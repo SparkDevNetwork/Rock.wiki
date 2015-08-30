@@ -255,6 +255,8 @@ data-code-language="<aspx, csharp, css, html, javascript, js, sql, xml>">{% if P
 
 Make sure you don't include any newlines after your opening pre tag or before your closing pre tag. Otherwise you'll have extra lines in the final styled document and it doesn't look good.
 
+> When the docs are generated the ColorCode library is used (`CodeColorizer().Colorize(...)`) and any of the following languages will be syntax color highlighted: aspx, c#, csharp, css, js, javascript, html, sql, and xml. 
+
 ### Action Labels
 When writing technical documentation it is often necessary to encourage the user to take certain actions like pressing a button or navigating a menu structure. To help with the aesthetics of these actions we have defined the following  inline styles for specific actions (please let us know if additional ones would be helpful).
 
