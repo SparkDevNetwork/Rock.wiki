@@ -399,27 +399,56 @@ We need 16 weeks of attendance data for families.  Jon’s thinking was that eac
 The Decker family attends approximately 80% of the time but that drops to 50% during the summer months (Jul - Sep).  88% of the time they attend the 9:00am service on Sunday but occasionally attend the 10:30am due to their hectic life schedule.  They check-in typically 0-15 minutes early, but 1 out of 4 times they are 0-15 minutes late (arriving after the event start time).
 
 ## Giving Data
+This represents the contribution (donation) data for a family.
 
 ```xml
-      <giving startGiving="12/25/2012" endingGivingWeeksAgo="0" percentGive="100" generalFund="75" buildingFund="25" growRatePercent="3" growFrequencyWeeks="52" specialGiftPercent="50">
+   <family>
+   ...
+      <giving startGiving="12/25/2012" frequency="monthly" endingGivingWeeksAgo="0" percentGive="100" generalAccount="75" buildingAccount="25" growRatePercent="3" growFrequencyWeeks="52" specialGiftPercent="50" 
+personGuid="8FEDC6EE-8630-41ED-9FC5-C7157FD1EAA4">
       </giving>
+   ...
+   </family>
 ```
 
  * startGiving - This is the date the giving begins.
- * endingGivingWeeksAgo - This is the number (int) of weeks ago when the giving stops.
- * percentGive - This is the percent (int) of the time that a weekly giving record should be generated.
- * `<fund>`Fund - The amount of money given to the named fund. A fund whose name matches the given prefix will be used if found.
- * growRatePercent - Percent of growth that occurs after the given number of growFrequencyWeeks occurs.
+ * frequency - one-time, weekly, monthly (a valid value from the Recurring Transaction Frequency defined type).
+ * endingGivingWeeksAgo - This is the number (int) of weeks ago when the giving stops.  If not given, today will be used.
+ * percentGive - This is the percent (int) of the time that a weekly giving record should be generated. If less than 100, then sometimes a giving transaction will not be created (based on a randomizer).
+ * `<fund>`Account - The amount of money given to the named fund (account). The prefix should match an existing Rock FinancialAccount name (starts with), otherwise the first active account will be used.
  * growFrequencyWeeks - Number of weeks after which the grow rate should occur.
+ * growRatePercent - Percent of growth that occurs after the given number of growFrequencyWeeks occurs.
  * specialGiftPercent - The percent of the total given that will be occasionally added as a special gift (like Christmas, Easter, special event).
+ * personGuid - the guid of the person who's being tied to the donation/contribution.
+
+## EventRegistration
+
+This is a set of event registration give data.  This will record a payment transaction in Rock. In the future we may create the event registration group member records too (future).
+
+```xml
+   <family>
+      ...
+      <eventRegistrations>
+         <event guid="future" personGuid="8FEDC6EE-8630-41ED-9FC5-C7157FD1EAA4" cost="299" date="" transactionCode="AT0AD5F1A9DA">
 
 
+      </eventRegistrations>
+      ...
+   </family>
+```
+
+* guid - the guid of the event (not implemented yet)
+* personGuid  - the person who registered
+* cost - the decimal value of the event cost
+* date - the date the person registered/paid
+* transactionCode - a cryptic code (you know how those things are) or leave blank and one will be auto-generated.
+
+
+## Notes
++ More than anything we should make sure that our data tells stories.  Placing an xml comment in front of a section will include that story in the output when everything is successfully loaded.
 ## Other stuff (future TODO)
-+ After check-in I think giving data would be next. Need something similar to map out different levels of giving.
-
 + Next up would be group data.  Need 10-15 "bible study groups".
 
-+ More than anything we should make sure that our data tells stories.  Placing an xml comment in front of a section will include that story in the output when everything is successfully loaded.
 
 Example: 
 ```xml
