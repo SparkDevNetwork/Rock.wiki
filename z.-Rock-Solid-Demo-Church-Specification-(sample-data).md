@@ -402,10 +402,12 @@ The Decker family attends approximately 80% of the time but that drops to 50% du
 This represents the contribution (donation) data for a family.
 
 ```xml
-   <family>
-   ...
-      <giving startGiving="12/25/2012" frequency="monthly" endingGivingWeeksAgo="0" percentGive="100" generalAccount="75" buildingAccount="25" growRatePercent="3" growFrequencyWeeks="52" specialGiftPercent="50" 
-personGuid="8FEDC6EE-8630-41ED-9FC5-C7157FD1EAA4">
+ <family>
+    ...
+    <giving startGiving="12/25/2012" frequency="monthly" endingGivingWeeksAgo="0" 
+       percentGive="100" generalAccount="75" buildingAccount="25" growRatePercent="3"
+       growFrequencyWeeks="52" specialGiftPercent="50" 
+       personGuid="8FEDC6EE-8630-41ED-9FC5-C7157FD1EAA4">
       </giving>
    ...
    </family>
@@ -426,12 +428,12 @@ personGuid="8FEDC6EE-8630-41ED-9FC5-C7157FD1EAA4">
 This is a set of event registration give data.  This will record a payment transaction in Rock. In the future we may create the event registration group member records too (future).
 
 ```xml
-   <family>
-      ...
-      <eventRegistrations>
-         <event guid="future" personGuid="8FEDC6EE-8630-41ED-9FC5-C7157FD1EAA4" cost="299" date="" transactionCode="AT0AD5F1A9DA">
-
-
+ <family>
+    ...
+    <eventRegistrations>
+       <event guid="future" personGuid="8FEDC6EE-8630-41ED-9FC5-C7157FD1EAA4"
+          cost="299" date="" transactionCode="AT0AD5F1A9DA">
+       ...
       </eventRegistrations>
       ...
    </family>
