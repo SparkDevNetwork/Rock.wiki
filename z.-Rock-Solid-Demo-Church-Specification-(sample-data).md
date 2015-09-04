@@ -432,7 +432,8 @@ This is a set of event registration give data.  This will record a payment trans
     ...
     <eventRegistrations>
        <event guid="future" personGuid="8FEDC6EE-8630-41ED-9FC5-C7157FD1EAA4"
-          cost="299" date="" transactionCode="AT0AD5F1A9DA">
+          account="Event Registration"
+          cost="299" date="7/1/2015 5:15" transactionCode="AT0AD5F1A9DA">
        ...
       </eventRegistrations>
       ...
@@ -441,8 +442,9 @@ This is a set of event registration give data.  This will record a payment trans
 
 * guid - the guid of the event (not implemented yet)
 * personGuid  - the person who registered
+* account - a Rock FinancialAccount Name (if not found it will create/add a new one).
 * cost - the decimal value of the event cost
-* date - the date the person registered/paid
+* date - the datetime the person registered/paid or a negative integer representing the number of days ago they registered. If left blank it will randomly select a date at some point in the recent past.
 * transactionCode - a cryptic code (you know how those things are) or leave blank and one will be auto-generated.
 
 
