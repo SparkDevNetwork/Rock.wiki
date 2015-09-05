@@ -418,7 +418,7 @@ This represents the contribution (donation) data for a family.
  * endingGivingWeeksAgo - This is the number (int) of weeks ago when the giving stops.  If not given, today will be used.
  * percentGive - This is the percent (int) of the time that a weekly giving record should be generated. If less than 100, then sometimes a giving transaction will not be created (based on a randomizer).
  * accountAmount - a comma delimited list of account-names:amount colon pairs. The amount of money given to the named fund (account). The account name should match an existing Rock FinancialAccount name otherwise the first active account will be used.
- * growFrequencyWeeks - Number of weeks after which the grow rate should occur.
+ * growFrequencyWeeks - Number of weeks after which the grow rate should occur. If empty or 0 then giving will never grow.
  * growRatePercent - Percent of growth that occurs after the given number of growFrequencyWeeks occurs.
  * specialGiftPercent - The percent of the total given that will be occasionally added as a special gift (like Christmas, Easter, special event).
  * personGuid - the guid of the person who's being tied to the donation/contribution.
