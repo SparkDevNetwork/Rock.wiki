@@ -405,7 +405,7 @@ This represents the contribution (donation) data for a family.
  <family>
     ...
     <giving startGiving="12/25/2012" frequency="monthly" endingGivingWeeksAgo="0" 
-       percentGive="100" generalAccount="75" buildingAccount="25" growRatePercent="3"
+       percentGive="100" accountTotal="general:75,building:25" growRatePercent="3"
        growFrequencyWeeks="52" specialGiftPercent="50" 
        personGuid="8FEDC6EE-8630-41ED-9FC5-C7157FD1EAA4">
       </giving>
@@ -417,7 +417,7 @@ This represents the contribution (donation) data for a family.
  * frequency - one-time, weekly, monthly (a valid value from the Recurring Transaction Frequency defined type).
  * endingGivingWeeksAgo - This is the number (int) of weeks ago when the giving stops.  If not given, today will be used.
  * percentGive - This is the percent (int) of the time that a weekly giving record should be generated. If less than 100, then sometimes a giving transaction will not be created (based on a randomizer).
- * `<fund>`Account - The amount of money given to the named fund (account). The prefix should match an existing Rock FinancialAccount name (starts with), otherwise the first active account will be used.
+ * accountTotal - a comma delimited list of account-names:amount colon pairs. The amount of money given to the named fund (account). The account name should match an existing Rock FinancialAccount name otherwise the first active account will be used.
  * growFrequencyWeeks - Number of weeks after which the grow rate should occur.
  * growRatePercent - Percent of growth that occurs after the given number of growFrequencyWeeks occurs.
  * specialGiftPercent - The percent of the total given that will be occasionally added as a special gift (like Christmas, Easter, special event).
