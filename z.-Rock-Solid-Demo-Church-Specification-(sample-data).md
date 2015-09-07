@@ -405,8 +405,8 @@ This represents the contribution (donation) data for a family.
  <family>
     ...
     <giving startGiving="12/25/2012" frequency="monthly" endingGivingWeeksAgo="0" 
-       percentGive="100" accountAmount="General Fund:75, Building Fund:25" growRatePercent="3"
-       growFrequencyWeeks="52" specialGiftPercent="50" 
+       percentGive="100" accountAmount="General Fund:75, Building Fund:25"
+       growRatePercent="3" growFrequencyWeeks="52" specialGiftPercent="50" 
        personGuid="8FEDC6EE-8630-41ED-9FC5-C7157FD1EAA4">
       </giving>
    ...
