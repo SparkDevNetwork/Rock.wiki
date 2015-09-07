@@ -414,7 +414,7 @@ This represents the contribution (donation) data for a family.
 ```
 
  * startGiving - This is the date the giving begins.
- * frequency - one-time, weekly, monthly (a valid value from the Recurring Transaction Frequency defined type).
+ * frequency - onetime, weekly, monthly.
  * endingGivingWeeksAgo - This is the number (int) of weeks ago when the giving stops.  If not given, today will be used.
  * percentGive - This is the percent (int) of the time that a weekly giving record should be generated. If less than 100, then sometimes a giving transaction will not be created (based on a randomizer).
  * accountAmount - a comma delimited list of account-names:amount colon pairs. The amount of money given to the named fund (account). The account name should match an existing Rock FinancialAccount name otherwise the first active account will be used.
