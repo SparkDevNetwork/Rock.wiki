@@ -407,7 +407,8 @@ This represents the contribution (donation) data for a family.
     <giving startGiving="12/25/2012" frequency="monthly" endingGivingWeeksAgo="0" 
        percentGive="100" accountAmount="General Fund:75, Building Fund:25"
        growRatePercent="3" growFrequencyWeeks="52" specialGiftPercent="50" 
-       personGuid="8FEDC6EE-8630-41ED-9FC5-C7157FD1EAA4">
+       personGuid="8FEDC6EE-8630-41ED-9FC5-C7157FD1EAA4"
+       imageUrls="http://storage.rockrms.com/sampledata/check-images/decker-01.png,http://storage.rockrms.com/sampledata/check-images/decker-02.png">
       </giving>
    ...
    </family>
@@ -420,7 +421,8 @@ This represents the contribution (donation) data for a family.
  * accountAmount - a comma delimited list of account-names:amount colon pairs. The amount of money given to the named fund (account). The account name should match an existing Rock FinancialAccount name otherwise the first active account will be used.
  * growFrequencyWeeks - Number of weeks after which the grow rate should occur. If empty or 0 then giving will never grow.
  * growRatePercent - Percent of growth that occurs after the given number of growFrequencyWeeks occurs.
- * specialGiftPercent - The percent of the total given that will be occasionally added as a special gift (like Christmas, Easter, special event).
+ * specialGiftPercent - (not implemented; future) The percent of the total given that will be occasionally added as a special gift (like Christmas, Easter, special event).
+ * imageUrls - Comma delimited list of image URLs to use for the transaction/check images. List is treated like a circular linked list.
  * personGuid - the guid of the person who's being tied to the donation/contribution.
 
 ## EventRegistration
