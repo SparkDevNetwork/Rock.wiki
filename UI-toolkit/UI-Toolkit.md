@@ -469,6 +469,22 @@ You also need to implement a `GridRebind` handler for data rebinding:
 
 If using a DeleteField in a grid but you want to suppress the delete confirmation dialog popup from appearing, set the `ShowConfirmDeleteDialog` property to false.
 
+## Grid Alert
+
+If your grid needs to have an alert notification-box functionality, just add a Rock:NotificationBox with a CSS class of "alert-grid".  This will properly style your alert box once its made visible in your code.
+
+```aspx-cs
+    <Rock:NotificationBox ID="nbClosedWarning" CssClass="alert-grid" runat="server"
+        NotificationBoxType="Info" Title="Note"
+        Text="This batch has been closed and transactions cannot be edited." Visible="false" 
+        Dismissable="false" />
+
+    <Rock:Grid ID="gMarketingCampaignAudiencesPrimary" runat="server" ... >
+        <Columns>
+            ...
+        </Columns>
+    </Rock:Grid>
+```
 
 ## Responsive Grid Features
 
