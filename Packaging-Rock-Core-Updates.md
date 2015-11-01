@@ -85,8 +85,9 @@ These are the steps we'll follow when creating an official update:
       8. RockJobSchedulerService
       9. CheckinClient
    2. Verify all migrations rollups have been added
-   3. Verify all migrations include [dbo] owner when creating stored procedures
-   4. Verify that installers for the following have been built (if needed), added to azure storage, and a migration includes the new download links
+   3. Add a final migration that nulls out the [dbo].[__MigrationHistory].[Model] column for the previous update's migrations.
+   4. Verify all migrations include [dbo] owner when creating stored procedures
+   5. Verify that installers for the following have been built (if needed), added to azure storage, and a migration includes the new download links
       1. Check Scanner
       2. Check-in Client  
       3. Job Scheduler Service
