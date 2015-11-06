@@ -488,6 +488,8 @@ These foreign ids may be referenced later in in the `<attribute ...>` element of
 
 ### recordStatus, connectionStatus, maritalStatus
 
+> NOTE: This is not implemented in the current version of the SampleData block.
+
 The import tool will pre-process the XML looking for all distinct recordStatus values, connectionStatus  values, and maritalStatus values.  If no matching values can be found in Rock, the import tool will warn the user which items will be created as new values (for the corresponding Rock DefinedType's DefinedValues) new ones will be added.  This will give the user a chance to correct any problems they may have with invalid data in their XML file.
 
 ### Example
@@ -515,6 +517,7 @@ The import tool will pre-process the XML looking for all distinct recordStatus v
             email="ted@rocksoliddemochurch.com​"
             emailIsActive="​true" emailDoNotEmail="false" recordType="person" recordStatus="active"
             connectionStatus="member"  maritalStatus="married" familyRole="adult"
+            anniversaryDate="1/4/1996"
             photoUrl="http://STORAGE.ROCKRMS.COM/photos/teddecker.jpg" 
             homePhone="6235553322" mobilePhone="6235553322" workPhone="602555-2911">
           <attributes>
