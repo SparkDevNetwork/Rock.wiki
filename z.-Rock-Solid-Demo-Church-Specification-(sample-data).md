@@ -2,8 +2,8 @@ These are the specifications for the Rock Solid demo church and sample data we'r
 
 ## SampleData Block
 
-> NOTE: Due to the current nature of the SampleData block, it is NOT recommended that you try to import more
-than 400 families at a time.  
+> NOTE: :warning: Due to the current nature of the SampleData block, it is NOT recommended that you try 
+> to import more than 400 families at a time.  
 
 The SampleData block attempts to DELETE all data associated with the given families, members, etc.  It does this so that you can run the import tool multiple times using the same family data.  However, it is possible to create related records while using the imported sample data which can't be removed by this tool.  In those cases your easiest option is to create a fresh database and start over.
 
