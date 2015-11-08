@@ -516,6 +516,7 @@ The import tool will pre-process the XML looking for all distinct recordStatus v
             lastName="Decker" birthDate="2/10/1973" age="38" gender="male"
             email="ted@rocksoliddemochurch.com​"
             emailIsActive="​true" emailDoNotEmail="false" recordType="person" recordStatus="active"
+            recordStatusReason="Deceased" suffix="Jr."
             connectionStatus="member"  maritalStatus="married" familyRole="adult"
             anniversaryDate="1/4/1996"
             photoUrl="http://STORAGE.ROCKRMS.COM/photos/teddecker.jpg" 
