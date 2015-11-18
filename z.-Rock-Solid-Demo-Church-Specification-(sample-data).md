@@ -543,6 +543,9 @@ The import tool will pre-process the XML looking for all distinct recordStatus v
                date="4/1/2012 1:30 PM" byGuid="2D562281-F4C5-4A0D-A2D2-CFA6D9217E77" />
             <note type="Personal Note" text="Important: notes can be marked as Alert" isAlert="true" />
           </notes>
+          <previousNames>
+            <name lastName=""/>
+          </previousNames>
         </person>
       </members>
       <giving startGiving="12/25/2012" endingGivingWeeksAgo="0" percentGive="100" 
