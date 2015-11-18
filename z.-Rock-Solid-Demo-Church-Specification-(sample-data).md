@@ -605,6 +605,19 @@ The import tool will pre-process the XML looking for all distinct recordStatus v
 
   </groups>
   
+  <connections>
+    <connection type="Involvement" opportunity="Children's" 
+            comment="I would love to help teach kids about Jesus." date="2015-10-11T00:00:00"
+            personGuid="1dfff821-e97c-4324-9883-cf59b5c5bdd6" />
+  </connections>
+
+  <following>
+    <follows personGuid="8FEDC6EE-8630-41ED-9FC5-C7157FD1EAA4" 
+           followsGuid="1dfff821-e97c-4324-9883-cf59b5c5bdd6" type="person" />
+    <follows personGuid="8FEDC6EE-8630-41ED-9FC5-C7157FD1EAA4"
+           followsGuid="CD65C668-B324-4F41-BBB7-BEC9C62233F1" type="group" />
+  </following>
+
   <security_roles>
     <group name="Communication Administrators" guid="B1906B7D-1A1E-41B9-BBA4-F4482CECAF7B" >
       <members>
