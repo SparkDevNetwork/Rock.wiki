@@ -639,7 +639,10 @@ The BadgeField will style your field's value into a standard [Bootstrap badge](h
 
 ![Rock:BadgeField](Attachments/UI-Toolkit/s_rock-grid-badge-field-example.png)
 
-You can control the badge color (BadgeType) based on the field's value by setting an appropriate *Min and/or *Max value (int) for the Success, Warning, Important, and Info properties as shown above.  If you need more control you can also implement a handler for `OnSetBadgeType` to do something like this:
+You can control the badge color (BadgeType) based on the field's value by setting an appropriate *Min and/or *Max value (int) for the Success, Warning, Important (deprecated), and Danger (Rock v4.1) and Info properties as shown above.  If you need more control you can also implement a handler for `OnSetBadgeType` to do something like this:
+
+> :exclamation: v:four: "Important" is being deprecated and "Danger" has been implemented in keeping with Bootstrap standard naming.
+
 
 ```csharp
     protected void Blocks_SetBadgeType( object sender, BadgeRowEventArgs e )
