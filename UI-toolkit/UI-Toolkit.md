@@ -261,6 +261,11 @@ If you add an "optiongroup" attribute to your ListItems the DropDownList will re
 
 ![Rock:DataDropDownList](Attachments/UI-Toolkit/rock-datadropdownlist2-example.png)
 
+Use the `SetValue` method when setting the selected value as this special extension method properly handles the case where the selected item is not in the list's current set of items.
+
+```csharp
+   ddlMyList.SetValue( someIdOrGuid );
+```
 
 # `Rock:DataTextBox`
 
