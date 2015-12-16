@@ -916,7 +916,7 @@ This creates a [Bootstrap Label](http://getbootstrap.com/components/#labels) but
 While you can set the `Text` property to include HTML (such as font icons), you can also do this a little easier just by setting the `IconCssClass` property to the [Font Awesome icon css class name](http://fortawesome.github.io/Font-Awesome/cheatsheet/) you want to be displayed in the label.
 
 ```aspx-cs
-  <Rock:HighlightLabel ID="HighlightLabel2" runat="server" LabelType="Danger" IconCssClass="icon-flag" Text="errors" />
+  <Rock:HighlightLabel ID="hlErrors" runat="server" LabelType="Danger" IconCssClass="fa-flag" Text="errors" />
 ```
 
 
@@ -1252,7 +1252,7 @@ Bind your list to a [DefinedType](Defined-Types) that's in the `Rock.Web.Cache.D
 This is used to create a standard Rock drop down list.  Similar to the `DataDropDownList` and the `RockCheckBoxList` this is a fairly straightforward type of DropDownList control -- except it adds the standard Rock `Help` and `Label` properties and gives you the additional databinding capabilities described earlier.
 
 ```aspx-cs
-    <Rock:RockDropDownList ID="aListControl" runat="server"
+    <Rock:RockDropDownList ID="ddlGenders" runat="server"
       Label="Genders" Help="Test for the help text" />
 ```
 
