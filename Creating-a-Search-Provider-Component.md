@@ -5,7 +5,7 @@ The Rock Framework has a pretty easy way to hook new "search providers" into the
     1. If one does not yet exist, add a route to a your page with this block (e.g. "Person/Search/{SearchType}/{SearchTerm}")
     2. If one does not yet exist, add a route to a page that can view the item (e.g. "Person/{personId}")
 
-When you add a new search component in your environment, Rock will automatically detect it and list it on the Search Services page (Administration->General Settings->Search Services)  For now, it's in there where you will need to specify the Result URL route (e.g. such as `Person/Search/name/{0}`) and the Search Label.  The Search Label will be displayed in the search box as a drop down option.  Later on, if you're going to ship your component, you'll probably want to create a migration for it using the steps below.
+When you add a new search component in your environment, Rock will automatically detect it and list it on the Search Services page (Administration->System Settings->Search Services)  For now, it's in there where you will need to specify the Result URL route (e.g. such as `Person/Search/name/{0}`) and the Search Label.  The Search Label will be displayed in the search box as a drop down option.  Later on, if you're going to ship your component, you'll probably want to create a migration for it using the steps below.
 
 ## Create a Migration 
 
