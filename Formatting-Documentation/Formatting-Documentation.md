@@ -304,7 +304,7 @@ Rock will not stand still.  It will grow and evolve. This means our documentatio
 > Note: Versioning is not a part of the HTMLBook standard.  If it doesn't work, well we can't blame them..., but it will work, and it will be AWESOME!
 
 ## How To Version
-As new versions of Rock are released the manuals will be versioned with them.  For each minor version a new set of documents will be produced.  This will be done by cloning the previous version's document in both the database (document and chapters) and filesystem (images).
+As new versions of Rock are released the manuals will be versioned with them.  For each minor version a new set of documents will be produced.  This will be done by cloning the previous version's document in both the database (document and chapters) and filesystem (images).  See [Adding a New Version of Documentation](http://admin.sparkdevnetwork.com/page/568) for details.
 
 ## Tracking Updates
 OK, so we have our documents and McKinley 1.0 is out the door. Then 2.0 is released.  Obviously, the manuals will need to change to reflect all of the new goodies.  But, if I'm a good user and have read all of the manuals to date I'm probably not looking forward to trying to find out what might have changed since the last version.  Talk about being punished for being good... Fear not, truth and justice will not allow a good person to be punished. 
