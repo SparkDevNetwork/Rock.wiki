@@ -9,7 +9,7 @@ In order to match a "duplicate" person record:
 
 ## On Exposing Data Externally
 
-1. In order to search (and see) person data, a the person MUST login.
+1. In order to search (and see) person data, the user MUST login.
 
 
 ## On Dates and Date Time
