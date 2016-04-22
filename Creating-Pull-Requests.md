@@ -1,6 +1,9 @@
 
 ## Ready to Contribute?
 
+First of all, [sign our Contributor Agreement](https://rockrms.blob.core.windows.net/developer/Contributor Agreement - FORM.pdf) and send a copy to nick@spark...  We're looking to avoid any unnecessary litigation and our
+lawyer said this is what we should do.
+ 
 When you're ready to get involved by fixing an issue or submitting an enhancement (which you've discussed with the team via a proposed enhancement issue) below are the steps you will need to take. These steps are designed to create a clean pull request that is easy to read by the core team -- which means a higher likelihood that your change will be accepted.
 
 ## Setting up your Fork and Syncing with Rock
