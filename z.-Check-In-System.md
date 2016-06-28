@@ -4,7 +4,12 @@ The Rock check-in system is a set of Blocks that operates in cooperation with a 
 
 [[Attachments/Checkin-System/blocks-workflow-checkinstate-diagram.png]]
 
-From a high level, the current-out-of-the-box flow for a _standard, successful_ check-in would be as follows (as visualized by http://www.websequencediagrams.com/)
+From a high level the Rock McKinley v5 page-block flow for a successful check-in would be as follows.
+
+[![Caption](Attachments/Checkin-System/s_Check-in-Page-Block-Flow-v5.png)][img1]
+[img1]: Attachments/Checkin-System/Check-in-Page-Block-Flow-v5.png
+
+From another perspective the Rock McKinley v4 flow for check-in would be as follows (as visualized by http://www.websequencediagrams.com/)
 
 [![Caption](Attachments/Checkin-System/s_standard-checkin-sequence.gif)][img1]
 [img1]: Attachments/Checkin-System/standard-checkin-sequence.gif
@@ -78,6 +83,7 @@ Currently there are eleven (11) standard Check-in Blocks (which inherit from `Ch
 9. **LocationSelect** - lists all locations for the selected group.
 10. **TimeSelect** - lists all applicable times for which the person can be checked in.
 11. **Success** - a success screen and handles printing any needed labels; returns to Welcome page-block.
+
 
 ### Standard Check-in Workflow Activities & Actions
 
