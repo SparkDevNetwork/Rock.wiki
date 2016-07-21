@@ -1,5 +1,5 @@
 Requirements for developing in Rock:
-* Visual Studio ~~2012~~ 2015 (including [[Visual Studio Express ~~2012~~ 2015 for Web|http://www.microsoft.com/visualstudio/eng/downloads#d-express-web]])
+* Visual Studio ~~2012~~ 2015 (including [[Visual Studio Express 2015 for Web|http://www.microsoft.com/visualstudio/eng/downloads#d-express-web]])
 
 The minimum requirements for running Rock:
 * ASP.NET 4.5.2
