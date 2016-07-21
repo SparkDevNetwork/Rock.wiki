@@ -1,6 +1,6 @@
 Here are some quick notes on a method to recreate migrations from scratch.
 
-- Use Visual Studio 2013 to create scripts for the new first migration so that the database will have all the same data as one would have had if they had migrated thru all the old migrations
+- Use Visual Studio ~~2013~~ 2015 to create scripts for the new first migration so that the database will have all the same data as one would have had if they had migrated thru all the old migrations
   - From the Visual Studio menu, choose Tools | Sql Server | New Data Comparison...
 
 - Data Compare Notes
