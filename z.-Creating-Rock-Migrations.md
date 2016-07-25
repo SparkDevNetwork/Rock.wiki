@@ -13,6 +13,16 @@ You should wait util your code is ready to commit to the develop branch before y
 
 Review and use the following checklists.
 
+## High Level Steps When Making Model Changes
+
+1. Add to the Model and compile
+2. Claim the migration token (see below)
+3. Add-Migration AddExampleNewPropertyToSomeModel (for example)
+4. Update-Database
+5. Run the Rock.CodeGeneration tool
+6. Commit/push if stable or finish next step if needed before commit/push.
+7. Then whatever UI blocks, etc need to be updated to take advantage of the new change or feature
+
 ## Create the new migration class
 
 1. Run any dev tools such as `Dev Tools\Sql\CodeGen_PagesBlocksAttributesMigration.sql` script.  It will output stuff you'll want to use in your next step.
