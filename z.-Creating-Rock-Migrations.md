@@ -4,7 +4,7 @@ There are some complexities with managing EF migrations in a multi-developer env
 
 * Pull latest develop branch and make sure you've run the latest migrations
 * If needed, merge your develop into your feature branch.
-* Claim the [Migration Token](http://admin.sparkdevnetwork.org/page/19) (Spark team internal use only)
+* Claim the [Migration Token](http://admin.sparkdevnetwork.org/page/19) (core team internal use only)
 * Create a new migration for your branch and test, test, test (up and down).
 * If needed, merge your feature branch to the develop branch.
 * Push your develop branch to origin.
@@ -16,7 +16,7 @@ Review and use the following checklists.
 ## High Level Steps When Making Model Changes
 
 1. Add to the Model and compile
-2. Claim the [Migration Token](http://admin.sparkdevnetwork.org/page/19) (Spark team internal use only)
+2. Claim the [Migration Token](http://admin.sparkdevnetwork.org/page/19) (core team internal use only)
 3. Add-Migration AddExampleNewPropertyToSomeModel (for example)
 4. Update-Database
 5. Run the Rock.CodeGeneration tool
