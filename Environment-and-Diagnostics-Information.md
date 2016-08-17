@@ -1,4 +1,4 @@
-Your environment diagnostics information helps other developers understand and reproduce issues, and should be included with every Github issue.
+Your environment diagnostics information helps other developers understand and reproduce problems with your Rock installation, and should be included with every Github issue.
 
 **To find your environment and diagnostics information:**
 
