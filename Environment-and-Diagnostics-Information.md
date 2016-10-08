@@ -1,3 +1,4 @@
+## Environment Diagnostics 
 Your environment diagnostics information helps other developers understand and reproduce problems with your Rock installation, and should be included with every Github issue.
 
 **To find your environment and diagnostics information:**
@@ -8,3 +9,7 @@ Your environment diagnostics information helps other developers understand and r
 4. Switch to the Diagnostics tab
 5. Scroll to the bottom of the diagnostics window and download the diagnostics file
 6. Attach your diagnostics file to this issue request.
+
+## Troubleshooting Performance 
+If you are troubleshooting page load performance in Rock, you can add `?showDebugTimings=true` to the URL.  Then scroll to the bottom of the page to see when and how long it took to load each block.  Note: This will only work if you have Administrate security for the current page.
+
