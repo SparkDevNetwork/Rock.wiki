@@ -9,6 +9,12 @@ From a high level the Rock McKinley v5 page-block flow for a successful check-in
 [![Caption](Attachments/Checkin-System/s_Check-in-Page-Block-Flow-v5.png)][img0]
 [img0]: Attachments/Checkin-System/Check-in-Page-Block-Flow-v5.png
 
+
+⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ 
+> WARNING!  The information below is for Rock v4 and earlier.  Rock v5 introduced the concept of Family Check-in and many new classes, properties and blocks were introduced that are not document here.
+
+⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ 
+
 From another perspective the Rock McKinley v4 flow for check-in would be as follows (as visualized by http://www.websequencediagrams.com/)
 
 [![Caption](Attachments/Checkin-System/s_standard-checkin-sequence.gif)][img1]
@@ -67,6 +73,7 @@ From another perspective the Rock McKinley v4 flow for check-in would be as foll
       end note
     Success->User: go to person select or welcome
 }}}}}}
+
 
 ### Standard Check-in Blocks
 
