@@ -26,7 +26,7 @@ Use this information to assist you with understanding what you should be using i
     release-x.y.z | These branches are typically the most stable and are typically unchanging once we move from [Alpha Testing](http://www.rockrms.com/page/473?Item=51) to [Beta Testing](http://www.rockrms.com/page/473?Item=91).  Once we're in beta testing, we typically create a hotfix-x.y.z+1 branch to address issues and critical fixes.  Depending on the length and success of our [Beta tester's](http://www.rockrms.com/page/473?Item=91) testing, this branch usually gets released after 4-8 weeks.  See the [ReleaseNotes page](http://www.rockrms.com/ReleaseNotes) for release date history.
    hotfix-x.y.z | These branches are created once we've collected and corrected enough bugs or critical fixes to justify the overhead and cost.
 
-## Hot Zone
+## pre-alpha-release
 _Setting up Your Rock Environment to Use a Weekly Build of the "pre-alpha-release" Branch_
 
 We normally recommend everyone use the released, packaged updates in their production Rock system. This is always a safe bet. However, to a few others, we might suggest using the `pre-alpha-release` branch. If you think running your production Rock environment off that branch is a bad idea – you may be correct.  It could be a terrible idea if you don't have someone on your team who: A) knows how to manage this risk and B) who has the needed skills to pull off this feat. You'll need a developer who's very comfortable with git and github, and a director who understands the pros and cons of taking this approach.
