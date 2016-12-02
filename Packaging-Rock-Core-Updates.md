@@ -2,9 +2,9 @@ This is intended for internal use.  This page explains how official Rock-Update 
 
 ## Forward: When Creating a New 1.x Release
 
-+ we'll branch develop to X.Y
-+ we'll create a X.Y.Z fix branch
-+ any bugs we find MUST be fixed in the X.Y.Z branch
++ we'll branch develop to release-X.Y
++ we'll create a hotfix-X.Y.Z branch
++ any bugs we find MUST be fixed in the hotfix-X.Y.Z branch and should be merged back to the develop branch
 
 
 ## Packaging Design Overview
@@ -67,13 +67,13 @@ To get only the official version number call the Rock.Version's `GetRockProductV
   + Any XML files (such as `foo\example.config`) that are to be transformed must have a corresponding `*.rock.xdt` file (as in `foo\example.config.rock.xdt`).  Details regarding [the Transformation Syntax](http://msdn.microsoft.com/en-us/library/dd465326%28=vs.110%29.aspx) can be found on the MSDN site. (There is also a [testing tool](https://webconfigtransformationtester.apphb.com/) over at appHarbor) After installing, the system will perform the transform and then remove the `*.rock.xdt` files.
 
 
-### Steps for Creating a Rock Update
+### Steps for Creating a Rock Update (release)
 
-The RockPackageBuilder will do most of the work when it comes to packaging. It will get list of all files added/changed/deleted since last tag, builds a new nuget package (Id: RockUpdate-X-Y-Z) with a dependency to the last RockUpdate, and build a Rock package (Id: Rock) with a dependency to the current RockUpdate-X-Y-Z package. However, there are still some steps that humans must perform.
+The RockPackageBuilder will do most of the work when it comes to packaging. It will get list of all files added/changed/deleted since last tag, build a new nuget package (Id: RockUpdate-X-Y-Z) with a dependency to the last RockUpdate, and build a Rock package (Id: Rock) with a dependency to the current RockUpdate-X-Y-Z package. However, there are still some steps that humans must perform.
 
 These are the steps we'll follow when creating an official update:
 
-1. Merge-Master Role
+1. Merge-Master Role (full release)
    1. Increment the `AssemblyVersion` and `AssemblyFileVersion` version numbers in the `AssemblyInfo.cs` for each project:
       1. Rock
       2. Rock.Version
@@ -96,9 +96,19 @@ These are the steps we'll follow when creating an official update:
    6. Create a version specific migration folder and move migrations
    7. Fix any compiler warnings
    8. Commit these changes.
-   9. Create a new Release-x.y.z branch from the develop branch and push
+   9. Create a new `release-x.y.z` branch from the develop branch and push
    10. Tag the release branch as 'X.Y.Z'.
-2. Package-Master Role
+
+2. Merge-Master Role (hotfix)  
+   1. Increment the `AssemblyVersion` and `AssemblyFileVersion` version numbers in the `AssemblyInfo.cs` for each project:
+      1. Rock
+      2. Rock.Version
+      3. and any other Rock assemblies that were modified since the last release
+   2. Commit these changes.
+   3. Create a new `hotfix-x.y.z` branch from the release branch and push
+   4. Tag the hotfix branch as 'X.Y.Z'.
+
+3. Package-Master Role
    1. **Git pull** and **switch to Release-x.y.z branch** (may have to select option to configure tracking for local branch).
    2. Verify that the version numbers in the Rock, Rock.Version, Rock.Migrations, and Rock.Rest projects are correct.
    3. **Build the Rock** solution with **RELEASE** (_not Debug_) configuration.
@@ -126,7 +136,7 @@ These are the steps we'll follow when creating an official update:
        7. If previous test was success, publish the two packages to https://www.myget.org/F/rock/ in the following order:
           1. RockUpdate-X-Y-Z.x.y.z.nupkg
           2. Rock.x.y.z.nupkg
-3. Package-Master Role
+4. Package-Master Role
    1. Merge the develop (or other appropriate branch) into the master branch (causes issues to auto-close and email the issue reporters)
 
 ## RockUpdater Design Overview
