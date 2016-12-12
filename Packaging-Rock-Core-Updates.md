@@ -199,6 +199,11 @@ Once you're finished with a hotfix branch, finish it by doing the following:
 1. Switch to develop branch.
 2. Click Merge.
 3. Select the hotfix commit and select Create Merge-Commit.
-4. Create a single new regular migration for each of the plugin hotfix migrations.
-   i. Add a comment before each section referencing the plugin hotfix migration number.
-   ii. Comment out the hotfix migration and include a reference to the regular migration.
+4. Create a single new regular migration for each of the plugin hotfix migrations:
+   1. Add-Migration MIGRATIONNAME
+   1. Add the SQL to a file called timestamp_MIGRATIONNAME.sql in the Migrations folder
+      i. Open the RockMigrationSQL.resx file and drag-drop the timestamp_MIGRATIONNAME.sql, then save it.
+   2. Add a comment before each section referencing the plugin hotfix migration number.
+   3. Comment out the hotfix migration and include a reference to the regular migration.
+   4. TEST 
+5. Create a new hotfix-x.y.z+1 branch for any possible fixes people are going to commit for the X.Y release.
