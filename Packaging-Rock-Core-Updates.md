@@ -106,7 +106,7 @@ These are the steps we'll follow when creating an official update:
       1. Rock
       2. Rock.Version
       3. and any other Rock assemblies that were modified since the last release
-   2. Verify all migrations rollups have been added to the Rock/Plugin/HotFixes AND THAT THEY SUCCESSFULLY RUN (and remember to comment out and create a regular migration in the develop branch -- see [[Merging Hotfix to Develop|merging-hotfix-to-develop]] below).
+   2. Verify all migrations rollups have been added to the Rock/Plugin/HotFixes AND THAT THEY SUCCESSFULLY RUN (and remember to comment out and create a regular migration in the develop branch -- see [Merging Hotfix to Develop](#merging-hotfix-to-develop) below).
    3. Commit these changes.
    4. Create a new `hotfix-x.y.z` branch from the release branch and push
    5. If a 'X.Y.Z' tag already exists, delete it and then Add Tag this hotfix branch as 'X.Y.Z'.
@@ -198,7 +198,7 @@ Once you're finished with a hotfix branch, finish it by doing the following:
 
 1. Switch to develop branch.
 2. Click Merge.
-3. Select the hotfix commit and select Create Merge Commit.
+3. Select the hotfix commit and select Create Merge-Commit.
 4. Create a single new regular migration for each of the plugin hotfix migrations.
    i. Add a comment before each section referencing the plugin hotfix migration number.
    ii. Comment out the hotfix migration and include a reference to the regular migration.
