@@ -118,27 +118,28 @@ These are the steps we'll follow when creating an official update:
 
 
 3. Package-Master Role
-   1. **Git pull** and **switch to Release-x.y.z branch** (may have to select option to configure tracking for local branch).
+   1. **Git pull** and **switch to Release-x.y.z (or hotfix) branch** (may have to select option to configure tracking for local branch).
    2. Verify that the version numbers in the Rock, Rock.Version, Rock.Migrations, and Rock.Rest projects are correct.
    3. **Build the Rock** solution with **RELEASE** (_not Debug_) configuration.
    4. Pull the latest from the [Rock-UpdatePackageBuilder](https://github.com/SparkDevNetwork/Rock-UpdatePackageBuilder)
        1. Open the Rock-UpdatePackageBuilder solution and re-build
        2. Change to the `Rock-UpdatePackageBuilder\RockPackageBuilder\bin\Debug` folder
-       3. Run the RockPackageBuilder from the command line (example: `RockPackageBuilder.exe -r C:\Misc\Rock-ChMS -l 0.1.6 -c 0.1.7`
+       3. Run the RockPackageBuilder from the command line (example: `RockPackageBuilder.exe -r C:\Misc\Rock-ChMS -l 0.1.6 -c 0.1.7 -n 0.1.6`
            1. Set the -r arg to be the location of your local repository
            1. Set the -l arg to be the last version (ie. the tag) that was built
            1. Set the -c arg to be the current version that is being built
+           1. Set the -n arg to be the last tag to compare with the current tag to build the release notes.
 
        4. Open the Rock.#.#.#.nupkg created during the previous step.
            1.  **Edit the release notes**.
            1.  **Edit the description and summary**.
-           1.  Verify it has a dependency to the current RockUpdate package.
+           1.  Verify it has a dependency to the current RockUpdate-X-Y-Z package.
        5. Open the RockUpdate-X-Y-Z.x.y.z.nupkg created during the earlier step.
            1.  Verify that the App_Data\Run.Migration file exists.
            2.  **Verify the files listed in the App_Data\deletefile.lst** (if it exists).
            3.  Verify it has a dependency to the previous RockUpdate package.
            4.  If there are any web.config (or other .xml) transformations needed, add any necessary  `*.rock.xdt` files in the appropriate folder under content as described in the Package MetaData section above.  Also keep a copy of them in the `Rock-UpdatePackageBuilder\NuGetLocal\artifacts\<x.y.z>` folder  
-       6. Publish the two packages to https://www.myget.org/F/rockbeta/ in the following order:
+       6. Publish the two packages to alpha (https://www.myget.org/F/rockalpha/) and then to beta (https://www.myget.org/F/rockbeta/) in the following order:
           1. RockUpdate-X-Y-Z.x.y.z.nupkg
           2. Rock.x.y.z.nupkg
           3. Test the update on http://RockBeta.azurewebsites.net
