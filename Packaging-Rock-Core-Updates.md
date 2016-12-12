@@ -115,6 +115,7 @@ These are the steps we'll follow when creating an official update:
    4. Commit these changes.
    5. Create a new `hotfix-x.y.z` branch from the release branch and push
    6. If a 'X.Y.Z' tag already exists, delete it and then Add Tag this hotfix branch as 'X.Y.Z'.
+   7. While on the hotfix-x.y.z branch, create a new hotfix-x.y.z+1 branch and push (for any possible fixes people are going to commit for the X.Y.Z+1 release.)
 
 
 3. Package-Master Role
@@ -212,4 +213,3 @@ Once you're finished with a hotfix branch, finish it by doing the following:
    3. Add a comment before each section referencing the plugin hotfix migration number.
    4. Comment out the hotfix migration and include a reference to the regular migration.
    5. TEST 
-5. Create a new hotfix-x.y.z+1 branch for any possible fixes people are going to commit for the X.Y release.
