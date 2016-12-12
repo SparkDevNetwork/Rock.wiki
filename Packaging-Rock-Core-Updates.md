@@ -108,11 +108,13 @@ These are the steps we'll follow when creating an official update:
       3. Control-click the hotfix commit and the earlier release- commit.
       4. In the Details window, sort by Relative Directory to determine which projects/DLLs have been updated since the release.
       5. For each changed projects, Increment the `AssemblyVersion` and `AssemblyFileVersion` version numbers in the `AssemblyInfo.cs`.
+      6. Update the same in the `Rock.Version` project.
 
    2. Verify all migrations rollups have been added to the Rock/Plugin/HotFixes AND THAT THEY SUCCESSFULLY RUN (and remember to comment out and create a regular migration in the develop branch -- see [Merging Hotfix to Develop](#merging-hotfix-to-develop) below).
-   3. Commit these changes.
-   4. Create a new `hotfix-x.y.z` branch from the release branch and push
-   5. If a 'X.Y.Z' tag already exists, delete it and then Add Tag this hotfix branch as 'X.Y.Z'.
+   3. Rebuild solution and fix any compiler warnings.
+   4. Commit these changes.
+   5. Create a new `hotfix-x.y.z` branch from the release branch and push
+   6. If a 'X.Y.Z' tag already exists, delete it and then Add Tag this hotfix branch as 'X.Y.Z'.
 
 
 3. Package-Master Role
