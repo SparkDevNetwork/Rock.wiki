@@ -73,6 +73,7 @@ The RockPackageBuilder will do most of the work when it comes to packaging. It w
 
 These are the steps we'll follow when creating an official update:
 
+
 1. Merge-Master Role (full release)
    1. Increment the `AssemblyVersion` and `AssemblyFileVersion` version numbers in the `AssemblyInfo.cs` for each project:
       1. Rock
@@ -99,15 +100,17 @@ These are the steps we'll follow when creating an official update:
    9. Create a new `release-x.y.z` branch from the develop branch and push
    10. Tag the release branch as 'X.Y.Z'.
 
+
 2. Merge-Master Role (hotfix)  
    1. Increment the `AssemblyVersion` and `AssemblyFileVersion` version numbers in the `AssemblyInfo.cs` for each project:
       1. Rock
       2. Rock.Version
       3. and any other Rock assemblies that were modified since the last release
-   2. Verify all migrations rollups have been added to the Rock/Plugin/HotFixes AND THAT THEY SUCCESSFULLY RUN (and remember to comment out and create a regular migration in the develop branch).
+   2. Verify all migrations rollups have been added to the Rock/Plugin/HotFixes AND THAT THEY SUCCESSFULLY RUN (and remember to comment out and create a regular migration in the develop branch: SEE _Merging Hotfix to Develop_ below).
    3. Commit these changes.
    4. Create a new `hotfix-x.y.z` branch from the release branch and push
    5. If a 'X.Y.Z' tag already exists, delete it and then Add Tag this hotfix branch as 'X.Y.Z'.
+
 
 3. Package-Master Role
    1. **Git pull** and **switch to Release-x.y.z branch** (may have to select option to configure tracking for local branch).
@@ -137,6 +140,8 @@ These are the steps we'll follow when creating an official update:
        7. If previous test was success, publish the two packages to https://www.myget.org/F/rock/ in the following order:
           1. RockUpdate-X-Y-Z.x.y.z.nupkg
           2. Rock.x.y.z.nupkg
+
+
 4. Package-Master Role
    1. Merge the develop (or other appropriate branch) into the master branch (causes issues to auto-close and email the issue reporters)
 
@@ -187,3 +192,13 @@ The RockInstanceId key (`public static readonly string ROCK_INSTANCE_ID = "RockI
    FROM [Attribute]
    WHERE [Key] = 'RockInstanceId'
 ```
+
+## Merging Hotfix to Develop
+Once you're finished with a hotfix branch, finish it by doing the following:
+
+1. Switch to develop branch.
+2. Click Merge.
+3. Select the hotfix commit and select Create Merge Commit.
+4. Create a single new regular migration for each of the plugin hotfix migrations.
+   i. Add a comment before each section referencing the plugin hotfix migration number.
+   ii. Comment out the hotfix migration and include a reference to the regular migration.
