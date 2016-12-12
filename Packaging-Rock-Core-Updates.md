@@ -102,10 +102,13 @@ These are the steps we'll follow when creating an official update:
 
 
 2. Merge-Master Role (hotfix)  
-   1. Increment the `AssemblyVersion` and `AssemblyFileVersion` version numbers in the `AssemblyInfo.cs` for each project:
-      1. Rock
-      2. Rock.Version
-      3. and any other Rock assemblies that were modified since the last release
+   1. Increment the `AssemblyVersion` and `AssemblyFileVersion` version numbers in the `AssemblyInfo.cs` for each project that changed since the previous release:
+      1. Open SmartGit Log.
+      2. Check only the hotfix branch and the release branch.
+      3. Control-click the hotfix commit and the earlier release- commit.
+      4. In the Details window, sort by Relative Directory to determine which projects/DLLs have been updated since the release.
+      5. For each changed projects, Increment the `AssemblyVersion` and `AssemblyFileVersion` version numbers in the `AssemblyInfo.cs`.
+
    2. Verify all migrations rollups have been added to the Rock/Plugin/HotFixes AND THAT THEY SUCCESSFULLY RUN (and remember to comment out and create a regular migration in the develop branch -- see [Merging Hotfix to Develop](#merging-hotfix-to-develop) below).
    3. Commit these changes.
    4. Create a new `hotfix-x.y.z` branch from the release branch and push
@@ -201,9 +204,9 @@ Once you're finished with a hotfix branch, finish it by doing the following:
 3. Select the hotfix commit and select Create Merge-Commit.
 4. Create a single new regular migration for each of the plugin hotfix migrations:
    1. Add-Migration MIGRATIONNAME
-   1. Add the SQL to a file called timestamp_MIGRATIONNAME.sql in the Migrations folder
-      i. Open the RockMigrationSQL.resx file and drag-drop the timestamp_MIGRATIONNAME.sql, then save it.
-   2. Add a comment before each section referencing the plugin hotfix migration number.
-   3. Comment out the hotfix migration and include a reference to the regular migration.
-   4. TEST 
+   2. Add the SQL to a file called timestamp_MIGRATIONNAME.sql in the Migrations folder
+      1. Open the RockMigrationSQL.resx file and drag-drop the timestamp_MIGRATIONNAME.sql, then save it.
+   3. Add a comment before each section referencing the plugin hotfix migration number.
+   4. Comment out the hotfix migration and include a reference to the regular migration.
+   5. TEST 
 5. Create a new hotfix-x.y.z+1 branch for any possible fixes people are going to commit for the X.Y release.
