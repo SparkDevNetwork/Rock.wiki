@@ -96,6 +96,7 @@ These are the steps we'll follow when creating an official update:
    5. Verify that there is a [migration that includes the latest version of the installers](Creating a migration for updated Installers).
    6. Create a version specific migration folder and move migrations
    7. Fix any compiler warnings
+   7. Perform Code-Gen operation (see David and then document below).
    8. Commit these changes.
    9. Create a new `release-x.y.z` branch from the develop branch and push
    10. Tag the release branch as 'X.Y.Z'.
@@ -112,6 +113,7 @@ These are the steps we'll follow when creating an official update:
 
    2. Verify all migrations rollups have been added to the Rock/Plugin/HotFixes AND THAT THEY SUCCESSFULLY RUN (and remember to comment out and create a regular migration in the develop branch -- see [Merging Hotfix to Develop](#merging-hotfix-to-develop) below).
    3. Rebuild solution and fix any compiler warnings.
+   3. Perform Code-Gen operation (see David and then document below).
    4. Commit these changes.
    5. Create a new `hotfix-x.y.z` branch from the release branch and push
    6. If a 'X.Y.Z' tag already exists, delete it and then Add Tag this hotfix branch as 'X.Y.Z'.
@@ -213,3 +215,7 @@ Once you're finished with a hotfix branch, finish it by doing the following:
    3. Add a comment before each section referencing the plugin hotfix migration number.
    4. Comment out the hotfix migration and include a reference to the regular migration.
    5. TEST 
+
+## Code-Gen Operation
+
+TBD
