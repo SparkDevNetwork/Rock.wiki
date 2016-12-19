@@ -153,6 +153,11 @@ These are the steps we'll follow when creating an official update:
 
 4. Package-Master Role
    1. Merge the develop (or other appropriate branch) into the master branch (causes issues to auto-close and email the issue reporters)
+      1. Switch to the master branch
+      2. Select Merge (verify that the latest release is selected) and press Create Merge-Commit
+      3. You should be prompted to just "Fast-Forward" (if not somethings not right), press Fast Forward
+      4. The changes have been committed so now just Push.
+   2. 
 
 ## RockUpdater Design Overview
 
