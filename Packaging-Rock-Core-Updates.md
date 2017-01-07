@@ -149,6 +149,7 @@ These are the steps we'll follow when creating an official update:
        7. If previous test was success, publish the two packages to https://www.myget.org/F/rock/ in the following order:
           1. RockUpdate-X-Y-Z.x.y.z.nupkg
           2. Rock.x.y.z.nupkg
+       8. Notify all Rock instances via new Spark broadcast.
 
 
 4. Package-Master Role
