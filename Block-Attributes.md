@@ -310,6 +310,21 @@ This field will build a drop down selector listing all the values for the given 
 
 > TODO: This section needs some actual content.
 
+### EncryptedTextField
+
+This store the block setting's configured value encrypted.  Your code will need to decrypt the value before using.
+
+```csharp
+    [EncryptedTextField( "Password", "Special Password", true, "", "", 1, null, true )]
+```
+
+You should decrypt before attempting to use the value in your code:
+
+```csharp
+   var password = Encryption.DecryptString( GetAttributeValue( "Password" ) );
+```
+
+
 ### EntityTypeField
 
 This will render a drop down list of all known Rock [Entities](Entities-(General)).  It's useful if your block has some general purpose functionality which can be applied to specific entities.
