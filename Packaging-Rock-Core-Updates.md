@@ -127,7 +127,7 @@ These are the steps we'll follow when creating an official update:
    4. Pull the latest from the [Rock-UpdatePackageBuilder](https://github.com/SparkDevNetwork/Rock-UpdatePackageBuilder)
        1. Open the Rock-UpdatePackageBuilder solution and re-build
        2. Change to the `Rock-UpdatePackageBuilder\RockPackageBuilder\bin\Debug` folder
-       3. Run the RockPackageBuilder from the command line (example: `RockPackageBuilder.exe -r C:\Misc\Rock-ChMS -l 0.1.6 -c 0.1.7 -n 0.1.6`
+       3. Run the RockPackageBuilder from the command line (example: `RockPackageBuilder.exe -r C:\Misc\Rock -l 0.1.6 -c 0.1.7 -n 0.1.6`
            1. Set the -r arg to be the location of your local repository
            1. Set the -l arg to be the last version (ie. the tag) that was built
            1. Set the -c arg to be the current version that is being built
