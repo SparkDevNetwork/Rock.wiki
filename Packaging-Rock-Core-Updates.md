@@ -77,7 +77,7 @@ These are the steps we'll follow when creating an official update:
 1. Merge-Master Role (full release)
    1. Increment the `AssemblyVersion` and `AssemblyFileVersion` version numbers in the `AssemblyInfo.cs` for each project:
       1. Rock
-      2. Rock.Version
+      2. Rock.Version (and the `AssemblyInformationalVersion` version)
       3. Rock.Migrations
       4. Rock.Rest
       5. CheckScannerUtility
@@ -109,7 +109,7 @@ These are the steps we'll follow when creating an official update:
       3. Control-click the hotfix commit and the earlier release- commit.
       4. In the Details window, sort by Relative Directory to determine which projects/DLLs have been updated since the release.
       5. For each changed projects, Increment the `AssemblyVersion` and `AssemblyFileVersion` version numbers in the `AssemblyInfo.cs`.
-      6. Update the same in the `Rock.Version` project.
+      6. Update the same and the `AssemblyInformationalVersion` in the `Rock.Version` project.
 
    2. Verify all migrations rollups have been added to the Rock/Plugin/HotFixes AND THAT THEY SUCCESSFULLY RUN (and remember to comment out and create a regular migration in the develop branch -- see [Merging Hotfix to Develop](#merging-hotfix-to-develop) below).
    3. Rebuild solution and fix any compiler warnings.
