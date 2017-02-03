@@ -75,7 +75,7 @@ These are the steps we'll follow when creating an official update:
 
 
 1. Merge-Master Role (full release)
-   1. Increment the `AssemblyVersion` and `AssemblyFileVersion` version numbers in the `AssemblyInfo.cs` for each project:
+   1. Verify that the `AssemblyVersion` and `AssemblyFileVersion` version numbers in the `AssemblyInfo.cs` for each project have the correct version (the version you are packaging):
       1. Rock
       2. Rock.Version (and the `AssemblyInformationalVersion` version)
       3. Rock.Migrations
@@ -100,6 +100,16 @@ These are the steps we'll follow when creating an official update:
    8. Commit these changes.
    9. Create a new `release-x.y.z` branch from the develop branch and push
    10. Tag the release branch as 'X.Y.Z'.
+   11. Switch back to develop branch and increment the `AssemblyVersion` and `AssemblyFileVersion` version numbers in the `AssemblyInfo.cs` for each project to the next future release (so that develop always has the next version):
+      1. Rock
+      2. Rock.Version (and the `AssemblyInformationalVersion` version)
+      3. Rock.Migrations
+      4. Rock.Rest
+      5. CheckScannerUtility
+      6. Rock.Wpf
+      7. StatementGenerator
+      8. RockJobSchedulerService
+      9. CheckinClient
 
 
 2. Merge-Master Role (hotfix)  
