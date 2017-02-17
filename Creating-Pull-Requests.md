@@ -10,8 +10,20 @@ When you're ready to get involved by fixing an issue or submitting an enhancemen
 
 Follow [the steps outlined in this other document](https://github.com/SparkDevNetwork/Rock/wiki/How-to-Maintain-a-RockWeb-Plugin-Environment-with-a-fork#create-your-fork).
 
+## Creating an Issue Fix Pull Requests
 
-## Create Pull Requests as Follows:
+If you have a tested fix for one of the [issues](https://github.com/SparkDevNetwork/Rock/issues) that can fixed in an upcoming hotfix, do the following to create a clean, single commit Pull Request for the core team.  The idea here is to avoid the [[What if...|Creating-Pull-Requests#what-if]] scenario described below.
+
+1. Using SmartGit...
+1. Pull the latest unpublished upstream (Spark) Rock "hotfix-x.y.z" branch and double-click it to create a local issuefix branch (and name it "issuefix-YOURINITIALS-####" ).
+1. Uncheck "track remote" when you checkout the branch (since you don't have rights to push to Spark)
+1. Apply your changes (see below**) to your local branch and then make a single commit [(w/proper commit message)](https://github.com/SparkDevNetwork/Rock/wiki/Committing-Your-Code).
+1. Click "Push" and SmartGit will create a branch on your fork with the updated changes.
+1. Go to GitHub and create a new Pull Request, comparing changes between SparkDevNetwork/Rock base:hotfix-x.y.z and YourFork/Rock base:this-pull-request.
+1. There should be a minimal number of files and lines changed so the core team can see exactly what's been changed.
+
+
+## Creating a Feature Pull Request
 
 Once you've got some changes that have been developed and tested, here are the steps you can use to create a clean, single commit Pull Request for the core team.  The idea here is to avoid the [[What if...|Creating-Pull-Requests#what-if]] scenario described below.
 
