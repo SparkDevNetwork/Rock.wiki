@@ -22,6 +22,10 @@ Lastly, this important UI Toolkit guide has not been converted to a book form ye
 
 Head over to the [Rock Developer Q & A site](http://www.rockrms.com/Rock/Ask/Developing).
 
+## I'd like to Contribute
+
+Read the [[Contributing to Rock|Contributing-to-Rock]] guide.
+
 ## I'm Contributing to Core or I'm a Core Team Member
 
 ### [[Core Developers Reference|z. Core Team Developers]]
