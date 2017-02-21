@@ -221,8 +221,8 @@ Please open an issue on `SparkDevNetwork/Rock` if you have suggestions for new l
 | `enhancement` | [search][search-rock-repo-label-enhancement] | [search][search-SparkDevNetwork-org-label-enhancement] | Feature requests. |
 | `bug` | [search][search-rock-repo-label-bug] | [search][search-SparkDevNetwork-org-label-bug] | Confirmed bugs or reports that are very likely to be bugs. |
 | `feedback` | [search][search-rock-repo-label-feedback] | [search][search-SparkDevNetwork-org-label-feedback] | General feedback more than bug reports or feature requests. |
-| `claim it` | [search][search-rock-repo-label-claim-it] | [search][search-SparkDevNetwork-org-label-claim-it] | Less complex issues which would be good first issues to work on for users who want to contribute to Rock. |
-| `confirmed` | [search][search-rock-repo-label-comfirmed] | [search][search-SparkDevNetwork-org-label-comfirmed] | Issues that have been confirmed by another party. |
+| `claim it` | [search][search-rock-repo-label-claimit] | [search][search-SparkDevNetwork-org-label-claimit] | Less complex issues which would be good first issues to work on for users who want to contribute to Rock. |
+| `confirmed` | [search][search-rock-repo-label-confirmed] | [search][search-SparkDevNetwork-org-label-confirmed] | Issues that have been confirmed by another party. |
 | `more-information-needed` | [search][search-rock-repo-label-more-information-needed] | [search][search-SparkDevNetwork-org-label-more-information-needed] | More information needs to be collected about these problems or feature requests (e.g. steps to reproduce). |
 | `needs-reproduction` | [search][search-rock-repo-label-needs-reproduction] | [search][search-SparkDevNetwork-org-label-needs-reproduction] | Likely bugs, but haven't been reliably reproduced. |
 | `duplicate` | [search][search-rock-repo-label-duplicate] | [search][search-SparkDevNetwork-org-label-duplicate] | Issues which are duplicates of other issues, i.e. they have been reported before. |
