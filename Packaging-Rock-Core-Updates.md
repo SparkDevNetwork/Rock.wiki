@@ -146,11 +146,11 @@ These are the steps we'll follow when creating an official update:
            1. Set the -c arg to be the current version that is being built
            1. Set the -n arg to be the last tag to compare with the current tag to build the release notes.
 
-       4. Open the Rock.#.#.#.nupkg created during the previous step.
+       4. Open the \NuGetLocal\Rock.#.#.#.nupkg created during the previous step.
            1.  **Edit the release notes**.
            1.  **Edit the description and summary**.
            1.  Verify it has a dependency to the current RockUpdate-X-Y-Z package.
-       5. Open the RockUpdate-X-Y-Z.x.y.z.nupkg created during the earlier step.
+       5. Open the \NuGetLocal\RockUpdate-X-Y-Z.x.y.z.nupkg created during the earlier step.
            1.  Verify that the App_Data\Run.Migration file exists.
            2.  **Verify the files listed in the App_Data\deletefile.lst** (if it exists).
            3.  Verify it has a dependency to the previous RockUpdate package.
