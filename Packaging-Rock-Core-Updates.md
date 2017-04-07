@@ -134,6 +134,9 @@ These are the steps we'll follow when creating an official update:
    1. **Git pull** and **switch to Release-x.y.z (or hotfix) branch** (may have to select option to configure tracking for local branch).
    2. Verify that the version numbers in the Rock, Rock.Version, Rock.Migrations, and Rock.Rest projects are correct.
    3. **Build the Rock** solution with **RELEASE** (_not Debug_) configuration.
+       1. Be sure to clean your solution and create a fresh database.
+       2. Be sure to build the RockWeb project too.
+       3. Run without debugging (Ctrl-F5)
    4. Pull the latest from the [Rock-UpdatePackageBuilder](https://github.com/SparkDevNetwork/Rock-UpdatePackageBuilder)
        1. Open the Rock-UpdatePackageBuilder solution and re-build
        2. Change to the `Rock-UpdatePackageBuilder\RockPackageBuilder\bin\Debug` folder
