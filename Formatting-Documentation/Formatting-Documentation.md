@@ -128,7 +128,7 @@ Also note the optional call-out mark-up.  If you screenshot has call-outs define
 >Note: At times you may want to adjust the height of an image to help with pagination with PDFs. You can add height 'hints' by adding `style='height: 450xp'` to the img tag. This height will be used when converting to PDF but will be ignored when rendering in the browser.
 
 ####Screenshots
-In an effort to make screenshots as consistent as possible please take all screenshots at a browser resolution of 1280x960.  When appropriate be user that the logged in user has the name of `Alisha Marble`.  Also please ensure that the Admin Bar (at the bottom) is hidden. This may mean that you need to hide it by editing in in page CSS. 
+In an effort to make screenshots as consistent as possible please take all screenshots at a browser (viewport) resolution of 1280x960. (We suggest using the Window [Resizer chrome plugin](https://chrome.google.com/webstore/detail/window-resizer/kkelicaakdanhinjdeammmilcgefonfh?hl=en) to make this super easy.) When appropriate be user that the logged in user has the name of `Alisha Marble`.  Also please ensure that the Admin Bar (at the bottom) is hidden. This may mean that you need to hide it by editing in in page CSS. 
 
 Also, if your screenshot is going to data shown be sure to use the official test data:
 * Rock Solid Church
