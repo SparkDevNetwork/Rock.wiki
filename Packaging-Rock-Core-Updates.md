@@ -75,95 +75,15 @@ These are the steps we'll follow when creating an official update:
 
 
 1. Merge-Master Role (full release)
-   1. Verify that the `AssemblyVersion` and `AssemblyFileVersion` version numbers in the `AssemblyInfo.cs` for each project have the correct version (the version you are packaging):
-      1. Rock
-      2. Rock.Version (and the `AssemblyInformationalVersion` version)
-      3. Rock.Migrations
-      4. Rock.Rest
-      5. CheckScannerUtility
-      6. Rock.Wpf
-      7. StatementGenerator
-      8. RockJobSchedulerService
-      9. CheckinClient
-   2. Verify all migrations rollups have been added
-   3. Add a final migration that nulls out the [dbo].[__MigrationHistory].[Model] column for the previous update's migrations.
-   4. Verify all migrations include [dbo] owner when creating stored procedures
-   5. Verify that installers for the following have been built (if needed), added to azure storage, and a migration includes the new download links
-      1. Check Scanner
-      2. Check-in Client  
-      3. Job Scheduler Service
-      4. Statement Generator
-   5. Verify that there is a [migration that includes the latest version of the installers](Creating a migration for updated Installers).
-   6. Create a version specific migration folder and move migrations
-   7. Fix any compiler warnings
-   7. Perform Code-Gen operation (see David and then document below).
-   8. Commit these changes.
-   9. Create a new `release-x.y.z` branch from the develop branch and push
-   10. Tag the release branch as 'X.Y.Z'.
-   11. Switch back to develop branch and increment the `AssemblyVersion` and `AssemblyFileVersion` version numbers in the `AssemblyInfo.cs` for each project to the next future release (so that develop always has the next version):
-      1. Rock
-      2. Rock.Version (and the `AssemblyInformationalVersion` version)
-      3. Rock.Migrations
-      4. Rock.Rest
-      5. CheckScannerUtility
-      6. Rock.Wpf
-      7. StatementGenerator
-      8. RockJobSchedulerService
-      9. CheckinClient
+> Moved to our internal site over at http://admin.sparkdevnetwork.com/page/592
 
 
 2. Merge-Master Role (hotfix)  
-   1. Increment the `AssemblyVersion` and `AssemblyFileVersion` version numbers in the `AssemblyInfo.cs` for each project that changed since the previous release:
-      1. Open SmartGit Log.
-      2. Check only the hotfix branch and the release branch.
-      3. Control-click the hotfix commit and the earlier release- commit.
-      4. In the Details window, sort by Relative Directory to determine which projects/DLLs have been updated since the release.
-      5. For each changed projects, Increment the `AssemblyVersion` and `AssemblyFileVersion` version numbers in the `AssemblyInfo.cs`.
-      6. Update the same and the `AssemblyInformationalVersion` in the `Rock.Version` project.
-
-   2. Verify all migrations rollups have been added to the Rock/Plugin/HotFixes AND THAT THEY SUCCESSFULLY RUN (and remember to comment out and create a regular migration in the develop branch -- see [Merging Hotfix to Develop](#merging-hotfix-to-develop) below).
-   3. Rebuild solution and fix any compiler warnings.
-   3. Perform Code-Gen operation (see David and then document below).
-   4. Commit these changes.
-   5. Create a new `hotfix-x.y.z` branch from the release branch and push
-   6. If a 'X.Y.Z' tag already exists, delete it and then Add Tag this hotfix branch as 'X.Y.Z'.
-   7. While on the hotfix-x.y.z branch, create a new hotfix-x.y.z+1 branch and push (for any possible fixes people are going to commit for the X.Y.Z+1 release.)
+> Moved to our internal site over at http://admin.sparkdevnetwork.com/page/592
 
 
 3. Package-Master Role
-   1. **Git pull** and **switch to Release-x.y.z (or hotfix) branch** (may have to select option to configure tracking for local branch).
-   2. Verify that the version numbers in the Rock, Rock.Version, Rock.Migrations, and Rock.Rest projects are correct.
-   3. **Build the Rock** solution with **RELEASE** (_not Debug_) configuration.
-       1. Be sure to clean your solution and create a fresh database.
-       2. Be sure to build the RockWeb project too.
-       3. Run without debugging (Ctrl-F5)
-   4. Pull the latest from the [Rock-UpdatePackageBuilder](https://github.com/SparkDevNetwork/Rock-UpdatePackageBuilder)
-       1. Open the Rock-UpdatePackageBuilder solution and re-build
-       2. Change to the `Rock-UpdatePackageBuilder\RockPackageBuilder\bin\Debug` folder
-       3. Run the RockPackageBuilder from the command line (example: `RockPackageBuilder.exe -r C:\Misc\Rock -l 1.6.1 -c 1.6.2 -n 1.6.1`
-           1. Set the -r arg to be the location of your local repository
-           1. Set the -l arg to be the last version (ie. the tag) that was built
-           1. Set the -c arg to be the current version that is being built
-           1. Set the -n arg to be the last tag to compare with the current tag to build the release notes.
-
-       4. Open the \NuGetLocal\Rock.#.#.#.nupkg created during the previous step.
-           1.  **Edit the release notes**. Add all major notes that are written up in Asana under the vX.0 project in the Project Description (you may need to click the "Show Project Description" link to see them).
-           1. Send these to the Communications Director/Project Manager for proofing.  _Wait until proofed._
-           1.  **Edit the description and summary**.
-           1.  Verify it has a dependency to the current RockUpdate-X-Y-Z package.
-       5. Open the \NuGetLocal\RockUpdate-X-Y-Z.x.y.z.nupkg created during the earlier step.
-           1.  Verify that the App_Data\Run.Migration file exists.
-           2.  **Verify the files listed in the App_Data\deletefile.lst** (if it exists).
-           3.  Verify it has a dependency to the previous RockUpdate package.
-           4.  If there are any web.config (or other .xml) transformations needed, add any necessary  `*.rock.xdt` files in the appropriate folder under content as described in the Package MetaData section above.  Also keep a copy of them in the `Rock-UpdatePackageBuilder\NuGetLocal\artifacts\<x.y.z>` folder  
-       6. Publish the two packages to alpha (https://www.myget.org/F/rockalpha/) and then to beta (https://www.myget.org/F/rockbeta/) in the following order:
-          1. RockUpdate-X-Y-Z.x.y.z.nupkg
-          2. Rock.x.y.z.nupkg
-          3. Test the update on http://RockBeta.azurewebsites.net
-       7. If previous test was success, publish the two packages to https://www.myget.org/F/rock/ in the following order:
-          1. RockUpdate-X-Y-Z.x.y.z.nupkg
-          2. Rock.x.y.z.nupkg
-       8. Notify all Rock instances via new Spark broadcast.
+> Moved to our internal site over at http://admin.sparkdevnetwork.com/page/592
 
 
 4. Package-Master Role
