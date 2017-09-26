@@ -1263,6 +1263,13 @@ This is used to create a standard Rock drop down list.  Similar to the `DataDrop
 
 ![Rock:RockDropDownList](Attachments/UI-Toolkit/rock-labeleddropdownlist-example.png)
 
+If you set the `EnhanceForLongLists` property to true, the DropDownList will enable the [Chosen plugin (by Harvest)](https://harvesthq.github.io/chosen/) search feature which makes finding things in the long drop down a breeze.
+
+```csharp
+<Rock:RockDropDownList ID="ddlRoles" runat="server" Label="Role"
+  AutoPostBack="true" OnSelectedIndexChanged="ddlRoles_SelectedIndexChanged"
+  EnhanceForLongLists="true" />
+```
 
 # `Rock:RockRadioButtonList`
 
