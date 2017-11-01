@@ -1,3 +1,0 @@
-These are the high level steps for creating a new Rockit SDK.  This is NOT for internal use only. Any .NET developer who understands git should be able to do this with these steps.  If you want to take this task for each new major release of Rock please contact the core team via our #developer channel on our Rock channel.
-
-Process moved to: https://app.process.st/templates/ggTXuHGzS3aCz73eXh9AZg/view/tasks/oPB3ITwL2Np-BQeHZENNoA
