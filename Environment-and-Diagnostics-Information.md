@@ -13,3 +13,14 @@ Your environment diagnostics information helps other developers understand and r
 ## Troubleshooting Performance 
 If you are troubleshooting page load performance in Rock, you can add `?showDebugTimings=true` to the URL.  Then scroll to the bottom of the page to see when and how long it took to load each block.  Note: This will only work if you have Administrate security for the current page.
 
+## Speeding Up Your Development (VS) Environment
+> From Mike Peterson
+
+ ![Web Project Properties](https://raw.github.com/wiki/SparkDevNetwork/Rock/Attachments/Environment-and-Diagnostics-Information/pasted_image_at_2017_09_29_02_01_pm.png)
+
+ ![Tools | Options | Debugging](https://raw.github.com/wiki/SparkDevNetwork/Rock/Attachments/Environment-and-Diagnostics-Information/pasted_image_at_2017_09_29_01_59_pm_720.png)
+
+ ![Tools | Options | IntelliTrace](https://raw.github.com/wiki/SparkDevNetwork/Rock/Attachments/Environment-and-Diagnostics-Information/pasted_image_at_2017_09_29_01_59_pm.png)
+
+
+
