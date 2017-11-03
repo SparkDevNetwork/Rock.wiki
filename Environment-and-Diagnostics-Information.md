@@ -16,11 +16,13 @@ If you are troubleshooting page load performance in Rock, you can add `?showDebu
 ## Speeding Up Your Development (VS) Environment
 > From Mike Peterson
 
-### Visual Studio: Web Project Properties
+### Visual Studio: RockWeb Property Pages
  ![Web Project Properties](https://raw.github.com/wiki/SparkDevNetwork/Rock/Attachments/Environment-and-Diagnostics-Information/pasted_image_at_2017_09_29_02_01_pm.png)
 
 ### Visual Studio: Tools > Options
  ![Tools | Options | Debugging](https://raw.github.com/wiki/SparkDevNetwork/Rock/Attachments/Environment-and-Diagnostics-Information/pasted_image_at_2017_09_29_01_59_pm_720.png)
+
+(VS2017 only):
 
  ![Tools | Options | IntelliTrace](https://raw.github.com/wiki/SparkDevNetwork/Rock/Attachments/Environment-and-Diagnostics-Information/pasted_image_at_2017_09_29_01_59_pm.png)
 
