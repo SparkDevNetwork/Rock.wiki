@@ -24,6 +24,12 @@ So, the NuGet package metadata for a couple of updates might look something like
 [![Caption](Attachments/Exporting-and-Packaging/s_rock-package-metadata.png)][img1]
 [img1]: Attachments/Exporting-and-Packaging/rock-package-metadata.png
 
+Without exception, a minor version (1.X.0) update will require that it be installed before any patches can be installed. This is enforced in the _patch_ release (1.X.Y) by using the "Tags" field in the package specifying "requires-1.X.0".
+
+### Super Patches
+
+Additionally, as long as a patch was created with the [RockPackageBuilder](https://github.com/SparkDevNetwork/Rock-UpdatePackageBuilder) specifying the -l option with the version number of the previous minor release (1.X.0), the patch package will include all changes since that minor release.  This is a super-patch.  In this case, the "Tags" field in that package can simply specify "requires-1.X.0" and doing so will allow the Rock admin to upgrade directly to that patch after the minor release is installed -- bypassing all other patches between the minor release and the latest patch release.
+
 The RockUpdate **block** handles the update process.
 
 **Regarding Uninstall**
