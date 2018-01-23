@@ -1,6 +1,6 @@
 Rock has a collection of fantastic UI controls that will help you develop blocks much quicker than if you had to write everything from scratch.  This toolkit is quickly becoming one of the coolest features for Rock developers.
 
-> NOTE: Just quickly scan through this page to familiarize yourself with all UI controls that are available and refer back to it later. 
+> NOTE: Just quickly scan through this page to familiarize yourself with all UI controls that are available and refer back to it later.
 
 
 
@@ -183,6 +183,31 @@ To set the selected items, use the `SelectedCampusIds` property setting it to a 
 ```
 
 
+# `Rock:Captcha`
+
+Creates a [reCAPTCHA](https://developers.google.com/recaptcha/) which will verify that the user is a person and not a robot. (Useful for forms or other blocks where you intend a user to submit text.)  The control can be marked as non-required to indicate that the user _may_ fill it out to verify they are a real person but would not be required to do so. This in particular would be advantageous in cases where you want to auto-approve a post from a verified real person.
+
+![Rock:Captcha](Attachments/UI-Toolkit/rock-captcha-example.png)
+
+```aspx-cs
+     <Rock:Captcha ID="cpCaptcha" runat="server" Required="true" Label="Verification" />
+```
+
+When processing any event where you want to be sure it was a real person that submitted the form you should call the following method to ensure that the captcha was actually valid:
+
+```csharp
+    bool isValid = cpCaptcha.IsResponseValid();
+```
+
+Before displaying the captcha control, you should call it's `.IsAvailable` property to determine if the captcha system is available on this Rock install. The admin must configure the captcha system first before it can be used. If the captcha is optional then you can just do something simple like:
+
+```csharp
+    cpCaptcha.Visible = cpCaptcha.IsAvailable;
+```
+
+Otherwise if it is required for proper operation of your block then you should display an error message to the user informing them that they must configure the captcha system to use your block.
+
+
 # `Rock:CategoryPicker`
 
 This gives your users the ability to select a category from a tree style view of categories.
@@ -252,7 +277,7 @@ DataDropDownList generates a simple dropdown list.
 Your can bind to the DataDropDownList using the `BindToDefinedType()` method shown in this example:
 
 ```csharp
-    var frequencyTypeGuid = 
+    var frequencyTypeGuid =
         new Guid( Rock.SystemGuid.DefinedType.FINANCIAL_PLEDGE_FREQUENCY );
     ddlFrequencyType.BindToDefinedType( DefinedTypeCache.Read( frequencyTypeGuid ) );
 ```
@@ -342,7 +367,7 @@ If you're expecting images to be uploaded, check out the [Rock:ImageUploader](UI
 
 
 # `Rock:Grid`
-The Rock Grid makes it a breeze to quickly display your entity lists. 
+The Rock Grid makes it a breeze to quickly display your entity lists.
 
 ```aspx-cs
         <Rock:Grid ID="gSites" runat="server" AllowSorting="true" OnRowSelected="gSites_Edit">
@@ -481,7 +506,7 @@ If your grid needs to have an alert notification-box functionality, just add a R
 ```aspx-cs
     <Rock:NotificationBox ID="nbClosedWarning" CssClass="alert-grid" runat="server"
         NotificationBoxType="Info" Title="Note"
-        Text="This batch has been closed and transactions cannot be edited." Visible="false" 
+        Text="This batch has been closed and transactions cannot be edited." Visible="false"
         Dismissable="false" />
 
     <Rock:Grid ID="gMarketingCampaignAudiencesPrimary" runat="server" ... >
@@ -533,7 +558,7 @@ The GridFilter provides a standard mechanism for filtering your grid and for ret
 _An excerpt from the `Financial.ascx` block._
 
 ```aspx-cs
-<Rock:GridFilter ID="rFilter" runat="server" 
+<Rock:GridFilter ID="rFilter" runat="server"
 OnApplyFilterClick="rFilter_ApplyFilterClick" OnDisplayFilterValue="rFilter_DisplayFilterValue">
   <Rock:DateTimePicker ID="dtStartDate" runat="server" SourceTypeName="Rock.Model.FinancialTransaction, Rock"
     PropertyName="TransactionDateTime" Label="From Date" />
@@ -625,7 +650,7 @@ There are a growing number of custom data-bound fields you can use inside a Rock
     <Rock:Grid ID="gGrid" runat="server">
         <Columns>
             <%-- ... Examples ... --%>
-            <Rock:BoolField DataField="IsSystem" HeaderText="System" 
+            <Rock:BoolField DataField="IsSystem" HeaderText="System"
                SortExpression="IsSystem" />
             <Rock:SecurityField />
         </Columns>
@@ -716,7 +741,7 @@ This field adds a standard "delete" button for each item in the grid.  You need 
 
 ## Grid `Rock:EditField`
 
-This field adds a standard "edit" button for each item in the grid. 
+This field adds a standard "edit" button for each item in the grid.
 
 ```aspx-cs
     <Rock:EditField OnClick="gGridExample_Edit" />
@@ -934,7 +959,7 @@ When the user chooses an image from their computer, it will _immediately_ upload
 
 ```csharp
     category.IconSmallFileId = imgIconSmall.ImageId;
-    
+
     // then save as usual...
     categoryService.Save( category, CurrentPersonId );
 ```
@@ -943,7 +968,7 @@ Once an image has been set, it will also display a thumbnail (50x50) of the imag
 
 ![Rock:ImageUploader2](Attachments/UI-Toolkit/rock-imageselector-example2.png)
 
-To display an image manually, perhaps in your `ShowEditDetails()` methods, simply set the ImageUploader's `ImageId` property to a valid file Id: 
+To display an image manually, perhaps in your `ShowEditDetails()` methods, simply set the ImageUploader's `ImageId` property to a valid file Id:
 
 ```csharp
     imgIconSmall.ImageId = category.IconSmallFileId;
@@ -1069,7 +1094,7 @@ Set the `Text` property and Rock will do the rest.  This also comes in handy whe
 # `Rock:NumberBox`
 
 This will create a entry field that that accepts a number that must be less than the specified `MaxLength` property and fall within the `MinimumValue` and `MaximumValue` as shown here:
- 
+
 ```aspx-cs
   <Rock:NumberBox runat="server" ID="tbCode" CssClass="input-mini"
     NumberType="Integer"
@@ -1084,7 +1109,7 @@ And because it inherits from the [Rock:RockTextBox](UI-Toolkit#rockrocktextbox) 
 
 > TODO Put example here
 
- 
+
 # `Rock:PagePicker`
 
 The PagePicker provides a mechanism to select an existing page.  For example, the SiteDetail block uses this to let you choose the default home page for the site being edited.  You can also use the `Required` property to require the user to set a value.  If you set the `Enabled` property to false, the picker will become read-only.
@@ -1096,7 +1121,7 @@ The PagePicker provides a mechanism to select an existing page.  For example, th
 
 ![Rock:PagePicker](Attachments/UI-Toolkit/rock-pagepicker-example.png)
 
-Set the `Enabled` property to false to make it read-only. 
+Set the `Enabled` property to false to make it read-only.
 
 Use the `SelectedValue` property to **get** the string (int) or SelectedValueAsInt()` to get the int value.  To **set** the page picker's selected page use the `SetValue( Page )` method.
 
@@ -1128,7 +1153,7 @@ To **set** the person picker's selected person you must set the `PersonId` and `
 
 ```csharp
     ppGroupMember.PersonId = groupMember.PersonId.ToString();
-    ppGroupMember.PersonName = groupMember.Person != null ? 
+    ppGroupMember.PersonName = groupMember.Person != null ?
         groupMember.Person.FullName : None.TextHtml;
 
     // or use SetValue if you already have a "person" object...
@@ -1167,7 +1192,7 @@ To **get** the selected person's id from the picker use the `PersonId` property,
 # `Rock:RockCheckBox`
 
 Generates a standard Rock checkbox with optional "help" feature (`Help` property) that slides open when the user clicks the help icon.
- 
+
 ```aspx-cs
     <Rock:RockCheckBox ID="RockCheckBox1" runat="server" Text="Show Child Pages"
   Help="Should child pages be displayed in a menu?"/>
@@ -1193,7 +1218,7 @@ This is a fairly straightforward CheckBoxList control -- except it adds the stan
 
 ```aspx-cs
     <Rock:RockCheckBoxList ID="cblGroupTypes" runat="server"
-        Label="Group Type(s)" DataTextField="Name" DataValueField="Id" 
+        Label="Group Type(s)" DataTextField="Name" DataValueField="Id"
         Help="Lorem ipsum dolor sit amet, consectetuer adipiscing elit." />
 ```
 
@@ -1346,7 +1371,7 @@ Use the `Visible` property to control whether or not to show the button:
     btnSecurity.Visible = report.IsAuthorized( "Administrate", CurrentPerson );
 ```
 
-In your block's `OnInit()` method you need to set the `EntityType` property of the security button. Later in your code, when you know what item is being edited, you can specify the actual Entity ID via the `EntityTypeId` property. 
+In your block's `OnInit()` method you need to set the `EntityType` property of the security button. Later in your code, when you know what item is being edited, you can specify the actual Entity ID via the `EntityTypeId` property.
 
 ```csharp
     protected override void OnInit( EventArgs e )
@@ -1366,7 +1391,7 @@ This is similar to the Grid's ToggleField, but it can be used standalone in your
 ```aspx-cs
     <Rock:Toggle ID="tShowPreview" runat="server" Label="Show Preview?"
         OnText="Yes" OffText="No" Checked="true"
-        Help="If set to yes, a preview will be shown immediately as you 
+        Help="If set to yes, a preview will be shown immediately as you
           update your criteria." />
 ```
 
