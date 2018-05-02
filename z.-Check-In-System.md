@@ -115,15 +115,15 @@ Currently there are eleven (11) standard Check-in Blocks (which inherit from `Ch
 
 As seen in the diagram above, these six (6) _standard_ check-in workflow `Activities` are invoked (by name) by the check-in blocks. The Activities are:
 
-1. **[Family Search](z.Check-In-System#activity-family-search)** 
-2. **[Person Search](z.Check-In-System#activity-person-search)** 
-3. **[Ability Level Search](z.Check-In-System#ability-level-search)**
-4. **[Location Search](z.Check-In-System#activity-location-search)** 
-5. **[Schedule Search](z.Check-In-System#activity-schedule-search)** 
-6. **[Save Attendance](z.Check-In-System#activity-save-attendance)**
-7. **[Load Schedules](z.Check-In-System#activity-load-schedules)**
-8. **[Schedule Select](z.Check-In-System#activity-schedule-select)**
-9. **[Create Check-Out Labels](z.Check-In-System#activity-create-check--out-labels)**
+1. **[Family Search](z.-Check-In-System#activity-family-search)** 
+2. **[Person Search](z.-Check-In-System#activity-person-search)** 
+3. **[Ability Level Search](z-.Check-In-System#ability-level-search)**
+4. **[Location Search](z.-Check-In-System#activity-location-search)** 
+5. **[Schedule Search](z.-Check-In-System#activity-schedule-search)** 
+6. **[Save Attendance](z.-Check-In-System#activity-save-attendance)**
+7. **[Load Schedules](z.-Check-In-System#activity-load-schedules)**
+8. **[Schedule Select](z.-Check-In-System#activity-schedule-select)**
+9. **[Create Check-Out Labels](z.-Check-In-System#activity-create-check-out-labels)**
 
 Each Activity is comprised of a list of `Actions` -- and those actions are automatically fired when an Activity is invoked.
 
