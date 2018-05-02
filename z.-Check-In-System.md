@@ -298,8 +298,7 @@ Let's look at this next layer a little closer...
 
 Here's a diagram depicting all the significant layers and properties of the CheckInState for your reference.  You can also find this class diagram in the Rock solution (called `CheckInStateClassDiagram`).
 
-[![Caption](Attachments/Checkin-System/s_checkinstate-class-diagram-layer-all.png)][CIStateAll]
-[CIStateAll]: Attachments/Checkin-System/checkinstate-class-diagram-layer-all.png
+<a href="https://raw.githubusercontent.com/wiki/SparkDevNetwork/Rock/Attachments/Checkin-System/checkinstate-class-diagram-layer-all.png"><img src="https://raw.githubusercontent.com/wiki/SparkDevNetwork/Rock/Attachments/Checkin-System/s_checkinstate-class-diagram-layer-all.png"></a>
 
 
 ## Custom Check-In Blocks
