@@ -6,8 +6,7 @@ The Rock check-in system is a set of Blocks that operates in cooperation with a 
 
 From a high level the Rock McKinley v5 page-block flow for a successful check-in would be as follows.
 
-[![Caption](Attachments/Checkin-System/s_Check-in-Page-Block-Flow-v5.png)][img0]
-[img0]: Attachments/Checkin-System/Check-in-Page-Block-Flow-v5.png
+<a href="https://raw.githubusercontent.com/wiki/SparkDevNetwork/Rock/Attachments/Checkin-System/Check-in-Page-Block-Flow-v5.png"><img src="https://raw.githubusercontent.com/wiki/SparkDevNetwork/Rock/Attachments/Checkin-System/s_Check-in-Page-Block-Flow-v5.png"></a>
 
 
 ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ 
