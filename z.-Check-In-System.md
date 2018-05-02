@@ -16,12 +16,12 @@ From a high level the Rock McKinley v5 page-block flow for a successful check-in
 
 From another perspective the Rock McKinley v4 flow for check-in would be as follows (as visualized by http://www.websequencediagrams.com/)
 
-[![Caption](Attachments/Checkin-System/s_standard-checkin-sequence.gif)][img1]
-[img1]: Attachments/Checkin-System/standard-checkin-sequence.gif
+<a href="https://raw.githubusercontent.com/wiki/SparkDevNetwork/Rock/Attachments/Checkin-System/standard-checkin-sequence.gif"><img src="https://raw.githubusercontent.com/wiki/SparkDevNetwork/Rock/Attachments/Checkin-System/s_standard-checkin-sequence.gif"></a>
+
 
 >Editor Note: Do NOT delete this sequence diagram markup below because I'm still hopeful that Github's Gollumn will begin supporting them again.  In the mean time I'm manually using the tool at www.websequencediagrams.com to generate an image for the markup.
 
-
+```
 {{{{{{ vs2010
     participant User
     Welcome-->WF: SaveState()
@@ -72,7 +72,7 @@ From another perspective the Rock McKinley v4 flow for check-in would be as foll
       end note
     Success->User: go to person select or welcome
 }}}}}}
-
+```
 
 ### Standard Check-in Blocks
 
@@ -300,6 +300,7 @@ Here's a diagram depicting all the significant layers and properties of the Chec
 
 [![Caption](Attachments/Checkin-System/s_checkinstate-class-diagram-layer-all.png)][CIStateAll]
 [CIStateAll]: Attachments/Checkin-System/checkinstate-class-diagram-layer-all.png
+
 
 ## Custom Check-In Blocks
 
