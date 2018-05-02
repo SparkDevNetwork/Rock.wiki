@@ -12,12 +12,11 @@ These remaining sections are being converted to Rock Developer Books and will be
 
 [![AboutRock](https://raw.github.com/wiki/SparkDevNetwork/Rock/Attachments/Home/section_01.png)](https://github.com/SparkDevNetwork/Rock/wiki/About-Rock)
 
-[![Dev202](https://raw.github.com/wiki/SparkDevNetwork/Rock/Attachments/Home/section_03.png)](https://github.com/SparkDevNetwork/Rock/wiki/Development-202-Additional-Essentials)
 [![Dev303](https://raw.github.com/wiki/SparkDevNetwork/Rock/Attachments/Home/section_04.png)](https://github.com/SparkDevNetwork/Rock/wiki/Development-303-Advanced-Stuff)
 
 Lastly, this important UI Toolkit guide has not been converted to a book form yet so it's only available here as a wiki page. (_Want to help update and convert this guide? Let Nick know._)
 
-[![Dev303](http://www.rockrms.com/GetImage.ashx?id=131&width=170&height=220)](https://github.com/SparkDevNetwork/Rock/wiki/UI-Toolkit)
+[![UIToolkit](http://www.rockrms.com/GetImage.ashx?id=131&width=170&height=220)](https://github.com/SparkDevNetwork/Rock/wiki/UI-Toolkit)
 
 ### Questions?
 
