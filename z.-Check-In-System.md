@@ -28,48 +28,68 @@ From another perspective the Rock McKinley v4 flow for check-in would be as foll
     User->+Welcome: *press search
     Welcome->-Search: redirect
     Search->User: show phone keypad
+    
     User->+Search: *enter phone
     Search-->WF: ProcessActivity("Family Search")
     Search-->WF: SaveState()
     Search->-FamilySelect: redirect
+    
     FamilySelect->User: show families
+
     User->+FamilySelect: *select family
     FamilySelect-->WF: ProcessActivity("Person Search")
     FamilySelect-->WF: SaveState
-    FamilySelect->-PersonSelect: redirect
-    PersonSelect->User: show family members
+    FamilySelect->-ActionSelect: redirect
+    
+    ActionSelect->User: show family members
+    
+    User->+ActionSelect: *select action (check-in)
+    ActionSelect-->WF: SaveState
+    ActionSelect->-PersonSelect: redirect
+    
     User->+PersonSelect: *select person
     PersonSelect-->WF: SaveState()
-   PersonSelect->-AbilityLevelSelect: redirect
+    PersonSelect->-AbilityLevelSelect: redirect
+    
     AbilityLevelSelect->User: show the person's ability level options
+
     User->+AbilityLevelSelect: *select ability level
     AbilityLevelSelect-->WF: ProcessActivity("Ability Level Search")
     AbilityLevelSelect-->WF: SaveState()
     AbilityLevelSelect->-GroupTypeSelect: redirect
+    
     GroupTypeSelect->User: show the person's group types
-    User->+GroupTypeSelect: *select group type
-    GroupTypeSelect-->WF: ProcessActivity("Group Search")
+
+    User->+GroupTypeSelect: *select a group type
     GroupTypeSelect-->WF: SaveState()
     GroupTypeSelect->-GroupSelect: redirect
-    GroupSelect->User: show group type's groups
+
+    GroupSelect->User: show groups
+
     User->+GroupSelect: *select group
     GroupSelect-->WF: ProcessActivity("Location Search")
     GroupSelect-->WF: SaveState()
     GroupSelect->-LocationSelect: redirect
+    
     LocationSelect->User: show group's locations
+
     User->+LocationSelect: *select location
     LocationSelect-->WF: ProcessActivity("Schedule Search")
     LocationSelect-->WF: SaveState()
     LocationSelect->-TimeSelect: redirect
+    
     TimeSelect->User: show times/schedules
+
     User->+TimeSelect: *select time(s)
     TimeSelect-->WF: ProcessActivity("Save Attendance")
     TimeSelect-->WF: SaveState()
     TimeSelect->-Success: redirect
+    
     Success-->WF: SaveState()
       note over Success, User
       if printFromServer then socket print labels
       end note
+      
     Success->User: go to person select or welcome
 }}}}}}
 ```
@@ -97,11 +117,13 @@ As seen in the diagram above, these six (6) _standard_ check-in workflow `Activi
 
 1. **[Family Search](Check-In-System#activity-family-search)** 
 2. **[Person Search](Check-In-System#activity-person-search)** 
-3. **[Group Search](Check-In-System#activity-group-search)**
-4. **[Ability Level Search](Check-In-System#ability-level-search)**
-5. **[Location Search](Check-In-System#activity-location-search)** 
-6. **[Schedule Search](Check-In-System#activity-schedule-search)** 
-7. **[Save Attendance](Check-In-System#activity-save-attendance)**
+3. **[Ability Level Search](Check-In-System#ability-level-search)**
+4. **[Location Search](Check-In-System#activity-location-search)** 
+5. **[Schedule Search](Check-In-System#activity-schedule-search)** 
+6. **[Save Attendance](Check-In-System#activity-save-attendance)**
+7. **[Load Schedules](Check-In-System#activity-load-schedules)**
+8. **[Schedule Select](Check-In-System#activity-schedule-select)**
+9. **[Create Check-Out Labels](Check-In-System#activity-create-check--out-labels)**
 
 Each Activity is comprised of a list of `Actions` -- and those actions are automatically fired when an Activity is invoked.
 
@@ -120,22 +142,28 @@ Actions:
 1. Find Family Members - family members are added to the `People` collection of the selected family in the `checkInState.CheckIn.Families` list
 2. Find Relationships - adds people for whom family members have the 'CanCheckin' attribute
 3. Load Group Types - for each GroupType that the `checkInState.Kiosk` performs check-in for, this action adds that GroupType to each person's list of GroupTypes
-4. Filter by Age - removes the GroupTypes from each family member that are not specific to their age
-5. Remove Empty People - remove any person who does not have a GroupType associated with them
-6. Update Last Attended - sets the `LastCheckIn` value for each person
-
-#### Activity: Group Search
-
-Actions:
-
-1. Load Groups
-2. Update Last Attended
+4. Filter GroupTypes by Age - removes the GroupTypes from each family member that are not specific to their age
+5. Filter GroupTypes by Grade -
+6. Load Groups -
+7. Filter Groups by Age -
+8. Filter Groups by Grade -
+9. Load Locations -
+10. Filter Locations by Threshold -
+11. Remove Empty Groups -
+12. Remove Empty Group Types
+13. Remove Empty People - remove any person who does not have a GroupType associated with them
+14. Load Schedules - 
+15. Update Last Attended - sets the `LastCheckIn` value for each person
 
 #### Activity: Ability Level Search
 
 Actions:
 
 1. Filter Groups by Ability Level (person may have changed their ability level prior to this)
+2. Filter Active Locations -
+3. Remove Empty Groups -
+4. Remove Empty Group Types -
+5. Set Available Schedules -
 
 #### Activity: Location Search
 
@@ -143,7 +171,8 @@ Actions:
 
 1. Load Locations
 2. Filter Active Locations
-3. Update Last Attended
+3. Remove Empty Groups
+4. Update Last Attended
 
 #### Activity: Schedule Search
 
@@ -157,6 +186,34 @@ Actions:
 
 1. Save Attendance
 2. Create Labels
+
+#### Activity: Load Schedules
+
+Actions:
+
+1. Load Schedules
+
+#### Activity: Schedule Select
+
+Filters the locations, groups, and group types by the selected schedule(s) in Family Check-In 
+
+Actions:
+
+1. Filter Locations By Schedule
+2. Remove Empty Locations 
+3. Remove Empty Groups
+4. Remove Empty Group Types
+5. Set Available Schedules
+6. Remove Previous Checkins
+
+#### Activity: Create Check-Out Labels
+
+Creates the labels to be printed during check-out 
+
+Actions:
+
+1. Create Labels
+
 
 ### Workflow Actions Uncovered
 
