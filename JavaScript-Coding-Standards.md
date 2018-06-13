@@ -83,7 +83,7 @@ Rock.settings.remove('favoriteColor');
 
 ## JS code style guide
 
-We try to adhere pretty closely to [Doug Crockford's JS style guide](http://javascript.crockford.com/code.html). We use `var` in front of all of our declarations, manually hoist our variables, and try to never use `eval`, etc.
+We try to adhere pretty closely to [Doug Crockford's JS style guide](http://crockford.com/javascript/code.html). We use `var` in front of all of our declarations, manually hoist our variables, and try to never use `eval`, etc.
 
 ### Common "Gotchas"
 
