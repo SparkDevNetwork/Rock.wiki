@@ -25,24 +25,3 @@ public class MyCustomJob : IJob
 }
 ```
 
-# Installing Job Scheduler on a separate server
-
-Download the Job Scheduler from Rock/Admin Tools/Power Tools/External Applications.
-
-Install it on a server.
-
-Copy the web.ConnectionString.config from your Rock website to the same directory that the service was installed.
-\Program Files (x86)\Spark Development Network\Rock RMS Job Scheduler Service
-
-Edit the RockJobSchedulerService.exe.config.  Make sure the app setting OrgTimeZone has the correct timezone.
-
-Edit your Rock website web.config.  Change RunJobsInIISContext to false.
-```xml
-<add key="RunJobsInIISContext" value=“false" />
-```
-
-Start the service via Administrative Tools/Services.
-
-If it has any issues starting you should see errors in the Event Viewer.
-
-IIS job errors will be in the exception list in Rock Admin Tools/System Setting.
