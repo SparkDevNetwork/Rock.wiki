@@ -138,6 +138,21 @@ From a high level, when the WebProjectManager `UpdatePackageAndBackup` method is
 3. If exceptions:
    1. Restore the old package file back to the `App_Data\Packages` folder.
 
+
+## Building Rockit SDK
+
+When a new release of the Rockit SDK is built, the proper Rock and RockUpdate nuget packages must be put into the App_Data/packages folder, otherwise when the SDK is updated, it could pull down every Rock version since the beginning and extract all those files.  That will not end well.
+
+For example, lets say you are building a Rockit SDK for version 1.7.2.  Then the App_Data/packages folder must have the following STUB nuget files (they don't have to include any of the actual updated code/DLLs):
+
+* Rock.1.7.2.nupkg
+* RockUpdate-1-7-2.1.7.2.nupkg
+* RockUpdate-1-7-1.1.7.1.nupkg
+* RockUpdate-1-7-0.1.7.0.nupkg
+
+Why are all those needed?  Because when the user updates to Rock v.1.7.3, the RockUpdate 1.7.3 package will be pulled down AND it probably has a dependency on RockUpdate v1.7.0.  If that v1.7.0 package was not on the filesystem, nuget would go fetch RockUpdate 1.7.0 -- and it probably has a dependency on RockUpdate 1.6.10, and you see where this goes.  That will continue until the end of the dependency chain is reached.  That's why we want to **include the oldest possible RockUpdate package** *that any future Rock updates will depend on*.
+
+
 ## Notes
 
 The RockInstanceId key (`public static readonly string ROCK_INSTANCE_ID = "RockInstanceId";`) is used by the `SystemSettings.GetRockInstanceId()` method to retrieve a globally unique identifier for each installation of Rock.  The value comes from the Guid of the RockInstanceId Attribute:
