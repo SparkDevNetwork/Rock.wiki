@@ -12,7 +12,7 @@ The following are the adopted coding standards:
      catch { }
 ```
 
-* All of the Visual Studio settings below can now be imported via the `Dev Tools/Env/rock_vs2015.vssettings` file.
+* All of the Visual Studio settings below can now be imported via the `Dev Tools/Env/rock_vs2015.vssettings` and `Dev Tools/Env/rock_vs2017.vssettings` file.
 
 * Use **Spaces** not TABs.  Use 4 spaces instead of a tab. In Visual Studio, under Tools->Options, Text Editor, C#, Tabs, set your Tab size and Indent size to 4 and radio option to "Insert spaces".
 
