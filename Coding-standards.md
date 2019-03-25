@@ -5,7 +5,7 @@ The following are the adopted coding standards:
 * See http://www.dotnetspider.com/tutorials/CodingStandards.doc
   * Except where noted in our [Naming Conventions](http://www.rockrms.com/Rock/BookContent/16/16#namingconventions) also follow items 1 through 11 in section **7. Naming Conventions and Standards**.
 
-* Always use braces -- even for single line cases (for, if/else, etc.).
+* Always use braces -- even for single line cases (for, if/else, etc.). (Not convinced? [Read this story.](https://embeddedgurus.com/barr-code/2014/03/apples-gotofail-ssl-security-bug-was-easily-preventable/).)
 
 * Empty Try Catch -- although rare, use this format for the empty catch
 ```csharp
