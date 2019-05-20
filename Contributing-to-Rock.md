@@ -188,7 +188,7 @@ and before colon for base or interface in type declaration
 [Adhere to the Code Guide.](https://github.com/SparkDevNetwork/Rock/wiki/JavaScript-Coding-Standards)
 
 - Use IDs, not classes as selectors `$('#hfItemId_' + this.options.controlId);`
-- `CamelCasing` for all variable declarations
+- `camelCasing` for all variable declarations
 - `PascalCasing` for class declarations
 - 2 spaces (no tabs)
 - strict mode
