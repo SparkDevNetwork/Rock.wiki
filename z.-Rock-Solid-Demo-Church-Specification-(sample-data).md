@@ -369,7 +369,7 @@ Below are 250+ more random addresses from around the demo church address.
 + 4157 W Columbine Dr, Phoenix, AZ 85029 (33.5993538, -112.1488724)
 + 4206 W Garden Dr, Phoenix, AZ 85029 (33.588466, -112.1494541)
 + 4216 W Willow Ave, Phoenix, AZ 85029 (33.6069794, -112.1501541)
-+ 4225 E McDowell Rd, Phoenix, AZ 85008 (33.4656423, -111.9908202)
++ 4225 E McDowell Rd, Phoenix, AZ 85008 (33.4656423, -111.9908202) Ace Hardware
 + E Angela Dr, Phoenix, AZ 85032 (33.6464882, -111.9951706)
 + E Angela Dr, Phoenix, AZ 85032 (33.6464882, -111.9951706)
 + 4702 E Clarendon Ave, Phoenix, AZ 85018 (33.4908409, -111.9807358)
@@ -392,8 +392,8 @@ Below are 250+ more random addresses from around the demo church address.
 + 7834 W Holly St, Phoenix, AZ 85035 (33.4701614, -112.228157)
 + 7841 W Pike Pl, Phoenix, AZ 85035 (33.4692726, -112.2283936)
 + N 20th Ln, Phoenix, AZ 85015 (33.52845, -112.1031113)
-+ 810 E Harmont Dr, Phoenix, AZ 85020 (33.5554962, -112.0633087)
-+ 8196 W Lynwood St, Phoenix, AZ 85043 (33.464592, -112.2351227)
++ 810 E Harmont Dr, Phoenix, AZ 85020 (33.5554962, -112.0633087) John Smith
++ 8196 W Lynwood St, Phoenix, AZ 85043 (33.464592, -112.2351227) Jonathan Smith, John Smith
 
 
 
