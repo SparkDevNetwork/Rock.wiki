@@ -360,7 +360,10 @@ Below are 250+ more random addresses from around the demo church address.
 + 4036 W Lupine Ave, Phoenix, AZ 85029 (33.5900497, -112.1470871)
 + 4062 W Mercer Ln, Phoenix, AZ 85029 (33.5850296, -112.1469955)
 + 4125 W Altadena Ave, Phoenix, AZ 85029 (33.5910339, -112.1484222)
-+ 4129 W Charter Oak Rd, Phoenix, AZ 85029 (33.5978737, -112.1479263)
+
+> Start business block
+
++ 4129 W Charter Oak Rd, Phoenix, AZ 85029 (33.5978737, -112.1479263) Copper State Glass and Screen
 + 4132 W Sweetwater Ave, Phoenix, AZ 85029 (33.6038284, -112.1490555)
 + 4145 W Paradise Dr, Phoenix, AZ 85029 (33.5942154, -112.1493073)
 + 4146 W Columbine Dr, Phoenix, AZ 85029 (33.5997963, -112.1484451)
@@ -370,6 +373,9 @@ Below are 250+ more random addresses from around the demo church address.
 + 4206 W Garden Dr, Phoenix, AZ 85029 (33.588466, -112.1494541)
 + 4216 W Willow Ave, Phoenix, AZ 85029 (33.6069794, -112.1501541)
 + 4225 E McDowell Rd, Phoenix, AZ 85008 (33.4656423, -111.9908202) Ace Hardware
+
+> End business block
+
 + E Angela Dr, Phoenix, AZ 85032 (33.6464882, -111.9951706)
 + E Angela Dr, Phoenix, AZ 85032 (33.6464882, -111.9951706)
 + 4702 E Clarendon Ave, Phoenix, AZ 85018 (33.4908409, -111.9807358)
