@@ -1,7 +1,7 @@
 ## Environment Diagnostics 
-Your environment diagnostics information helps other developers understand and reproduce problems with your Rock installation, and should be included with every Github issue.
+Certain environment information helps other developers understand and reproduce problems with your Rock installation and could be useful with certain issues.
 
-**To find your environment and diagnostics information:**
+**To find your environment information:**
 
 1. Hover your cursor at the bottom of a window in Rock, the admin bar will show
 2. Press the (i) icon to display the Rock Information window.
