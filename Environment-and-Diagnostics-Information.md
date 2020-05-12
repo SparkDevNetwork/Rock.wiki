@@ -6,9 +6,6 @@ Your environment diagnostics information helps other developers understand and r
 1. Hover your cursor at the bottom of a window in Rock, the admin bar will show
 2. Press the (i) icon to display the Rock Information window.
 3. Note down your Rock Version and Client Culture Setting.
-4. Switch to the Diagnostics tab
-5. Scroll to the bottom of the diagnostics window and download the diagnostics file
-6. Attach your diagnostics file to this issue request.
 
 ## Troubleshooting Performance 
 If you are troubleshooting page load performance in Rock, you can add `?showDebugTimings=true` to the URL.  Then scroll to the bottom of the page to see when and how long it took to load each block.  Note: This will only work if you have Administrate security for the current page.
