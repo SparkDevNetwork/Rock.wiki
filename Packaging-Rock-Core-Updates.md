@@ -75,6 +75,13 @@ To get only the official version number call the Rock.Version's `GetRockProductV
 
 ### Steps for Creating a Rock Update (release)
 
+> IMPORTANT!  You must configure your git client to fetch updated tags. Otherwise it's possible that you will not fetch items that were re-tagged since the initial build (perhaps during the alpha release) when the tags were first pulled.  You probably want to add this to your .git\config:
+> 
+>``` 
+> [remote "origin"]
+> ...
+>	fetch = +refs/tags/*:refs/tags/*
+
 The RockPackageBuilder will do most of the work when it comes to packaging. It will get list of all files added/changed/deleted since last tag, build a new nuget package (Id: RockUpdate-X-Y-Z) with a dependency to the last RockUpdate, and build a Rock package (Id: Rock) with a dependency to the current RockUpdate-X-Y-Z package. However, there are still some steps that humans must perform.
 
 These are the steps we'll follow when creating an official update:
