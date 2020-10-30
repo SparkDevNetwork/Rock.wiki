@@ -190,6 +190,9 @@ TBD
 
 # Update / Appendix
 
+## Oct 30, 2020
+The RockUpdate-1-6-0.1.6.0.nupkg package in the regular (prod) repo was changed (again) to not have a dependency on the RockUpdate-1-5-5.1.5.5.nupkg.
+
 ## July 1, 2020
 
 Due to increasing costs of our MyGet repo, in the next week or so we're going to trim the available RockUpdate-x.y.z packages that exist prior to v1.8.0 (RockUpdate-1-8-0.1.8.0.nupkg).  What that means is, that package will NOT include a dependency section so that it will no longer attempt to fetch anything missing prior to that update.  **In other words, installing anything earlier than Rock v8 will no longer be supported.**
@@ -197,3 +200,4 @@ Due to increasing costs of our MyGet repo, in the next week or so we're going to
 ## Oct 9, 2019
 
 Due to increasing costs of our MyGet repo, in the next week or so we're going to trim the available RockUpdate-x.y.z packages that exist prior to v1.6.0 (RockUpdate-1-6-0.1.6.0.nupkg).  What that means is, that package will NOT include a dependency section so that it will no longer attempt to fetch anything missing prior to that update.  **In other words, installing anything earlier than Rock v6 will no longer be supported.**
+
