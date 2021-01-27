@@ -20,16 +20,18 @@ The following are the adopted coding standards:
 
 * Other C# "Spacing" Settings
 
-    ![Check both 'Insert space within argument list parenthesis' options](Attachments/Coding-Standards/s_vs-formatting-spacing-1.png)
+    ![Check both 'Insert space within argument list parentheses' options](Attachments/Coding-Standards/s_vs-formatting-spacing-1.png)
 
-     Check both 'Insert space within argument list parenthesis' options
+     Check both 'Insert space within argument list parentheses' options
 
     ![Check three other spacing options](Attachments/Coding-Standards/s_vs-formatting-spacing-2.png)
 
      Check:
     * Insert space after keywords in control flow statements
-    * Insert space within parenthesis of expressions
-    * Insert spaces inside parenthesis for control flow statements
+    * Insert space within parentheses of expressions
+    * Insert space with parentheses of type casts
+    * Insert spaces inside parentheses for control flow statements
+    * Insert space after cast
 
     ![Check four more spacing options for delimiters](Attachments/Coding-Standards/s_vs-formatting-spacing-2.png)
 
