@@ -136,9 +136,9 @@ If you are not a developer or cannot hire one to help you execute your idea, we'
 
 ### Your First Code Contribution
 
-Unsure where to begin contributing to Rock? You can start by looking through these `Claim It` issues:
+Unsure where to begin contributing to Rock? You can start by looking through these `Status: Available` issues:
 
-* [Claim It][claim-it] - issues which should only require a small amount of code, and a test or two.
+* [Status: Available] - issues which should only require a small amount of code, and a test or two.
 
 If you want to read about using Rock or developing plugins for Rock, the [Rock Documentation](https://www.rockrms.com/Learn/Documentation) and  [Developer Guides](https://www.rockrms.com/Developer) are free and available online.
 
@@ -208,26 +208,18 @@ and before colon for base or interface in type declaration
 
 This section lists the labels we use to help us track and manage issues and pull requests. Most labels are used across all `SparkDevNetwork` repositories, but some are specific to `SparkDevNetwork/Rock`.
 
-[GitHub search](https://help.github.com/articles/searching-issues/) makes it easy to use labels for finding groups of issues or pull requests you're interested in. For example, you might be interested in [open issues across `SparkDevNetwork/Rock` and all Spark Development Network-owned packages which are labeled as bugs, but still need to be reliably reproduced](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+user%3ASparkDevNetwork+label%3Abug+label%3Aneeds-reproduction) or perhaps [open pull requests in `SparkDevNetwork/Rock` which haven't been reviewed yet](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Apr+repo%3ASparkDevNetwork%2fRock+comments%3A0). To help you find issues and pull requests, each label is listed with search links for finding open items with that label in `SparkDevNetwork/Rock` only and also across all Rock repositories. We  encourage you to read about [other search filters](https://help.github.com/articles/searching-issues/) which will help you write more focused queries.
-
-The labels are loosely grouped by their purpose, but it's not required that every issue have a label from every group or that an issue can't have more than one label from the same group.
-
-Please open an issue on `SparkDevNetwork/Rock` if you have suggestions for new labels, and if you notice some labels are missing on some repositories, then please open an issue on that repository.
 
 #### Type of Issue and Issue State
 
-| Label name | `SparkDevNetwork/Rock` :mag_right: | `SparkDevNetwork`‑org :mag_right: | Description |
-| --- | --- | --- | --- |
-| `enhancement` | [search][search-rock-repo-label-enhancement] | [search][search-SparkDevNetwork-org-label-enhancement] | Feature requests. |
-| `bug` | [search][search-rock-repo-label-bug] | [search][search-SparkDevNetwork-org-label-bug] | Confirmed bugs or reports that are very likely to be bugs. |
-| `feedback` | [search][search-rock-repo-label-feedback] | [search][search-SparkDevNetwork-org-label-feedback] | General feedback more than bug reports or feature requests. |
-| `claim it` | [search][search-rock-repo-label-claimit] | [search][search-SparkDevNetwork-org-label-claimit] | Less complex issues which would be good first issues to work on for users who want to contribute to Rock. |
-| `confirmed` | [search][search-rock-repo-label-confirmed] | [search][search-SparkDevNetwork-org-label-confirmed] | Issues that have been confirmed by another party. |
-| `more-information-needed` | [search][search-rock-repo-label-more-information-needed] | [search][search-SparkDevNetwork-org-label-more-information-needed] | More information needs to be collected about these problems or feature requests (e.g. steps to reproduce). |
-| `needs-reproduction` | [search][search-rock-repo-label-needs-reproduction] | [search][search-SparkDevNetwork-org-label-needs-reproduction] | Likely bugs, but haven't been reliably reproduced. |
-| `duplicate` | [search][search-rock-repo-label-duplicate] | [search][search-SparkDevNetwork-org-label-duplicate] | Issues which are duplicates of other issues, i.e. they have been reported before. |
-| `wontfix` | [search][search-rock-repo-label-wontfix] | [search][search-SparkDevNetwork-org-label-wontfix] | The Rock core team has decided not to fix these issues for now, either because they're working as intended or for some other reason. |
-| `plugin-idea` | [search][search-rock-repo-label-plugin-idea] | [search][search-SparkDevNetwork-org-label-plugin-idea] | Feature request which might be good candidates for new plugins, instead of extending Rock. |
+| Label name  | Description |
+| --- |  --- |
+| `Type:enhancement` |   Feature requests. We don't track feature requests here, instead they go into the Ideas board at http://community.rockrms.com/Ideas. |
+| `Type: Bug`  | Confirmed bugs or reports that are very likely to be bugs. |
+| `Status: Available`   | Less complex issues which would be good first issues to work on for users who want to contribute to Rock. |
+| `Status: Confirmed`   | Issues that have been confirmed by another party. |
+| `Not Yet Reproduced`   | Likely bugs, but haven't been reliably reproduced. |
+| `Type: Duplicate`  | Issues which are duplicates of other issues, i.e. they have been reported before. |
+| `Status: Unable/Cannot Fix`  | The Rock core team has decided not to fix these issues for now, either because they're working as intended or for some other reason. |
 
 #### Topic Categories
 
