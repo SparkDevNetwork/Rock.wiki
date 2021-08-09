@@ -1,4 +1,8 @@
+
+# RockUpdate v1.0
 This is intended for internal use.  This page explains how official Rock-Update packages should be made and it also includes design notes and instructions regarding exporting pages, blocks, etc. from Rock.  This is for [Trello card #34](https://trello.com/c/E1f4xPzx) and [Trello card #133](https://trello.com/c/lDmdempX).
+
+A new RockUpdate v2.0 is being completed which removes the NuGet portion of the process so we can fetch the update bits from our own cloud storage.
 
 ## Forward: When Creating a New 1.x Release
 
@@ -190,8 +194,11 @@ TBD
 
 # Update / Appendix
 
+## Aug 9, 2021
+Alpha/Beta Repo - Due to increasing costs of our MyGet repo, today we removed the available RockUpdate-x.y.z packages that exist prior to v1.10.0 (RockUpdate-1-10-0.1.10.0.nupkg)  What that means is, that 10.0 package will NOT include a dependency section so that it will no longer attempt to fetch anything missing prior v10.0.  **In other words, installing anything earlier than Rock v10 will no longer be supported in an alpha/beta environment.**
+
 ## Mar 11, 2021
-Due to increasing costs of our MyGet repo (on the alpha and beta feeds), today we removed the available RockUpdate-x.y.z packages that exist prior to v1.9.0 (RockUpdate-1-9-0.1.9.0.nupkg)  What that means is, that 9.0 package will NOT include a dependency section so that it will no longer attempt to fetch anything missing prior v9.0.  **In other words, installing anything earlier than Rock v9 will no longer be supported in an alpha/beta environment.**
+Alpha/Beta Repo - Due to increasing costs of our MyGet repo, today we removed the available RockUpdate-x.y.z packages that exist prior to v1.9.0 (RockUpdate-1-9-0.1.9.0.nupkg)  What that means is, that 9.0 package will NOT include a dependency section so that it will no longer attempt to fetch anything missing prior v9.0.  **In other words, installing anything earlier than Rock v9 will no longer be supported in an alpha/beta environment.**
 
 ## Oct 30, 2020
 The RockUpdate-1-6-0.1.6.0.nupkg package in the regular (prod) repo was changed (again) to not have a dependency on the RockUpdate-1-5-5.1.5.5.nupkg.
