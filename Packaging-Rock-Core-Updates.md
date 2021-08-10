@@ -20,6 +20,16 @@ The package will consist of a \install\ folder and a \content\ folder:
 
 The `content` folder will contain all the updated items from the 'RockWeb' project.  The `install` folder contains the `deletefile.lst` if one exists for that update.  The `deletefile.lst` contains the files to be removed for that update.
 
+## Additional Details
+For the moment, [additional details are documented internally](https://triumph.slab.com/posts/rock-updater-2021-xszwgl0u) but they can be moved here at a later date.
+
+
+------
+------
+ *The remainder of this is for the old v1 updater.*
+
+------
+------
 
 
 # RockUpdate v1.0
