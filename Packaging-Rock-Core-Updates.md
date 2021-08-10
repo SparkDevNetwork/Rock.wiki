@@ -1,3 +1,26 @@
+# RockUpdate v2.0
+This is intended for internal use.  This page explains how official Rock-Update packages should be made and the corresponding design notes.
+
+## 2.0 Packaging Design Overview
+
+An official Rock update (e.g., v12.5 or 1.12.5.0) will consist of one zipped `*.rockpkg` package file that includes any changed file items for that update/release/patch and a file that contains the list of items to be deleted for that release.
+
+**Structure**
+The package will consist of a \install\ folder and a \content\ folder:
+
+```
++---content
+|   |   web.config.rock.xdt
+|   |
+|   +---bin
+|   \---Blocks
+\---install
+        deletefile.lst
+```
+
+The `content` folder will contain all the updated items from the 'RockWeb' project.  The `install` folder contains the `deletefile.lst` if one exists for that update.  The `deletefile.lst` contains the files to be removed for that update.
+
+
 
 # RockUpdate v1.0
 This is intended for internal use.  This page explains how official Rock-Update packages should be made and it also includes design notes and instructions regarding exporting pages, blocks, etc. from Rock.  This is for [Trello card #34](https://trello.com/c/E1f4xPzx) and [Trello card #133](https://trello.com/c/lDmdempX).
