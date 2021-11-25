@@ -1,4 +1,4 @@
-**Rock RMS** is the open-source, extensible Relationship Management System (for managing People, Families, Groups, etc.) which was released on October 21, 2014. 
+[**Rock RMS**](https://linkify.me/Bw6XRat) is the open-source, extensible Relationship Management System (for managing People, Families, Groups, etc.) which was [**released**](https://linkify.me/Bw6XRat) on October 21, 2014. 
 
 This wiki is the secondary source of documentation for **developers** working with or contributing to Rock.  If you're not a developer, we recommend you visit the [Rock RMS website](http://www.rockrms.com/).
 
