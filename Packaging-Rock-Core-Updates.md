@@ -20,6 +20,19 @@ The package will consist of a \install\ folder and a \content\ folder:
 
 The `content` folder will contain all the updated items from the 'RockWeb' project.  The `install` folder contains the `deletefile.lst` if one exists for that update.  The `deletefile.lst` contains the files to be removed for that update.
 
+## Upgrading Rock
+
+As of v13.0 ([6f8f8be](https://github.com/SparkDevNetwork/Rock/commit/6f8f8be8a68a85914522458dabc1c3112bc37ffe)) the new RockUpdate block no longer uses NuGet.  Instead it is based on the approach used by the RockShop package installation and uses a simple unzip approach to updating.
+
+### v13.1 - Roslyn
+
+If someone upgrades Rock rapidly from one version to another, due to the fact that Roslyn might be compiling the previously installed *.ascx.cs blocks we have seen the RockUpdate fail to unzip the Roslyn compiler:
+
+> There is a problem installing v1.13.0. We were not able to replace an important file (The process cannot access the file 'C:\inetpub\wwwroot\Bin\roslyn\VBCSCompiler.exe' because it is being used by another process.) after the update.
+
+To address this, a change ([8390c2d](https://github.com/SparkDevNetwork/Rock/commit/8390c2d368ffc0dc33c66a38103de0f7c9bf929c)) was made in v13.1 to disallow updating Rock if Roslyn is still compiling. 
+
+
 ## Additional Details
 For the moment, [additional details are documented internally](https://triumph.slab.com/posts/rock-updater-2021-xszwgl0u) but they can be moved here at a later date.
 
